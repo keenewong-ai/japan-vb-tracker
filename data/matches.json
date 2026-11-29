@@ -6910,21 +6910,34 @@
   {
     "id": "plusliga-barkom-lublin-2026-11-28",
     "datetime": "2026-11-29T03:30:00+08:00",
-    "status": "upcoming",
+    "status": "final",
     "competition": "PlusLiga",
     "home": "Jastrzębie Barkom",
     "away": "BOGDANKA LUK Lublin",
     "venue": "Hala Widowiskowo-Sportowa, Jastrzębie-Zdrój",
-    "score": null,
-    "setScores": null,
+    "score": "0-3",
+    "setScores": [
+      "14-25",
+      "23-25",
+      "24-26"
+    ],
     "broadcast": "Polsat Sport 1／Polsat Sport Extra 2（波蘭 20:20 起）",
     "japanPlayers": [
       "高橋藍",
       "小川智大"
     ],
     "gender": "men",
-    "playerStats": {},
-    "note": "PlusLiga 第9節；波蘭 11/28 20:30＝港 11/29 03:30＠Jastrzębie-Zdrój vs Lublin（lkpslublin.pl 官方 terminarz 確認開波時間）。轉播 Polsat Sport 1／Polsat Sport Extra 2（波蘭 20:20 起；Polsat Sport 官方轉播稿 2026-11-27）。",
+    "playerStats": {
+      "高橋藍": {
+        "points": 12,
+        "note": "先發；12 分（mecze24 球員得分表／Polsat Sport 戰報）"
+      },
+      "小川智大": {
+        "points": 0,
+        "note": "先發自由人；0 分（mecze24 球員得分表；Polsat Sport 先發名單）"
+      }
+    },
+    "note": "PlusLiga 第9節完場；Jastrzębie Barkom 主場 0-3 負 BOGDANKA LUK Lublin（14-25, 23-25, 24-26；78分鐘＠Hala Widowiskowo-Sportowa, Jastrzębie-Zdrój）。高橋藍先發 12 分，小川智大先發自由人 0 分。Lublin 開幕 9 連勝、聯賽仍唯一不敗。MVP Mikołaj Sawicki。來源：Polsat Sport／mecze24 2026-11-28。",
     "leagueCountry": "波蘭",
     "leagueCountryCode": "pl"
   },
@@ -7343,40 +7356,60 @@
   {
     "id": "efeler-sportoto-ziraat-2026-11-28",
     "datetime": "2026-11-29T00:00:00+08:00",
-    "status": "upcoming",
+    "status": "final",
     "competition": "Efeler Ligi (Men)",
     "home": "Spor Toto",
     "away": "Ziraat Bankkart",
     "venue": "TVF Ziraat Bankkart Voleybol Salonu, Ankara",
-    "score": null,
-    "setScores": null,
+    "score": "3-2",
+    "setScores": [
+      "25-15",
+      "25-22",
+      "21-25",
+      "16-25",
+      "15-13"
+    ],
     "broadcast": "TRT Spor Yıldız",
     "japanPlayers": [
       "石川祐希"
     ],
     "gender": "men",
-    "playerStats": {},
-    "note": "Efeler 第8節；土耳其 11/28 19:00＝港 11/29 00:00＠TVF Ziraat Bankkart Voleybol Salonu, Ankara（主隊 Spor Toto；TVF 2026-2027 11月官方賽程 PDF 確認場地同轉播 TRT Spor Yıldız；開波時間另據 ziraatbankasisporkulubu.com 官方 fikstur）。",
+    "playerStats": {
+      "石川祐希": {
+        "points": 5,
+        "note": "先發；5 分（攻擊5／15、決定率33%；攻擊失誤2、被攔2；發球10／失誤1／ace0；接發7、正面率43%、完美率14%；攔網0；Efeler VolleyStation 官方球員統計頁／TRT Spor 先發名單）"
+      }
+    },
+    "note": "Efeler 第8節完場；Spor Toto 主場 3-2 勝 Ziraat Bankkart（25-15, 25-22, 21-25, 16-25, 15-13；128分鐘、1500人＠TVF Ziraat Bankkart Voleybol Salonu）。石川祐希先發 5 分（攻擊5）。Ziraat 本季聯賽第10場錄得首場落敗。來源：Efeler VolleyStation 官方場次頁／球員統計頁、TRT Spor 2026-11-28。",
     "leagueCountry": "土耳其",
     "leagueCountryCode": "tr"
   },
   {
     "id": "serie-a1-talmassons-milano-2026-11-28",
     "datetime": "2026-11-29T03:00:00+08:00",
-    "status": "upcoming",
+    "status": "final",
     "competition": "Serie A1 (Women)",
     "home": "Cda Volley Talmassons Fvg",
     "away": "Numia Vero Volley Milano",
     "venue": "Pala Carnera, Udine",
-    "score": null,
-    "setScores": null,
+    "score": "0-3",
+    "setScores": [
+      "18-25",
+      "14-25",
+      "17-25"
+    ],
     "broadcast": null,
     "japanPlayers": [
       "佐藤淑乃"
     ],
     "gender": "women",
-    "playerStats": {},
-    "note": "意甲第11節；義 11/28 20:00 CET＝港 11/29 03:00＠Udine（Lega 官方日曆）",
+    "playerStats": {
+      "佐藤淑乃": {
+        "points": 1,
+        "note": "替補上場；1 分（官方 tabellini 列名 Sato，非 Non entrate；legavolleyfemminile.it）"
+      }
+    },
+    "note": "意甲第11節完場；Cda Volley Talmassons Fvg 主場 0-3 負 Numia Vero Volley Milano（18-25, 14-25, 17-25；72分鐘、3500人＠Pala Carnera, Udine）。佐藤淑乃替補上場、1 分。MVP Danesi 10 分。來源：legavolleyfemminile.it 官方 tabellini／Numia 官方戰報 2026-11-28。",
     "leagueCountry": "意大利",
     "leagueCountryCode": "it"
   },
@@ -8244,10 +8277,16 @@
     "note": "SuperLega；義 2/28 18:00 CET＝港 3/1 01:00＠Allianz Cloud vs Pordenone（powervolleymilano.it 官方曆）"
   },
   {
-    "status": "upcoming",
+    "status": "final",
     "competition": "Ligue A (Women)",
-    "score": null,
-    "setScores": null,
+    "score": "2-3",
+    "setScores": [
+      "20-25",
+      "20-25",
+      "25-19",
+      "26-24",
+      "8-15"
+    ],
     "broadcast": null,
     "japanPlayers": [
       "宮部愛芽世"
@@ -8260,8 +8299,8 @@
     "datetime": "2026-11-29T03:00:00+08:00",
     "home": "Chamalières",
     "away": "Levallois Paris Saint-Cloud",
-    "venue": null,
-    "note": "法甲女第10節；法 11/28 20:00 CET＝港 11/29 03:00 客場 vs Chamalières（SpikeLive／BetExplorer）"
+    "venue": "Maison des Sports de Clermont-Ferrand",
+    "note": "法甲女第10節完場；Chamalières 主場 2-3 負 Levallois Paris Saint-Cloud（20-25, 20-25, 25-19, 26-24, 8-15；觀眾 418＠Maison des Sports de Clermont-Ferrand）。宮部愛芽世今場未見公式登錄（LNV Data Project 公式記録名單無其名），個人數據不記入。來源：LNV Data Project 公式記録 2026-11-28。"
   },
   {
     "status": "upcoming",
