@@ -7842,33 +7842,48 @@
   {
     "id": "sultanlar-eczacibasi-galatasaray-2026-11-29",
     "datetime": "2026-11-29T23:00:00+08:00",
-    "status": "upcoming",
+    "status": "final",
     "competition": "Sultanlar Ligi (Women)",
     "home": "Eczacıbaşı Peron İstanbul",
     "away": "Galatasaray Daikin",
     "venue": "Eczacıbaşı Spor Kulübü HDI Sigorta Spor Salonu, İstanbul",
-    "score": null,
-    "setScores": null,
+    "score": "3-0",
+    "setScores": [
+      "25-15",
+      "25-14",
+      "25-19"
+    ],
     "broadcast": "TRT Spor Yıldız／Hulu（日本）",
     "japanPlayers": [
       "石川真佑"
     ],
     "gender": "women",
-    "playerStats": {},
-    "note": "土超女第11節；土耳其 11/29 18:00＝港 23:00 主場對 Galatasaray＠Eczacıbaşı Spor Kulübü HDI Sigorta Spor Salonu（Eczacıbaşı 官網賽程；TVF 2026-2027 11月官方賽程 PDF 確認轉播 TRT Spor Yıldız）。",
+    "playerStats": {
+      "石川真佑": {
+        "points": 0,
+        "note": "列官方名單但未上場（Sultanlar Ligi 官方 VolleyStation scoresheet：各局欄位空白、0 觸球）"
+      }
+    },
+    "note": "土超女第11節完場；Eczacıbaşı Peron İstanbul 主場 3-0 勝 Galatasaray Daikin（25-15, 25-14, 25-19；77分鐘、3506人＠Eczacıbaşı Spor Kulübü HDI Sigorta Spor Salonu）。石川真佑列官方名單但未上場。最高分 Antropova 19 分。來源：Sultanlar Ligi 官方 VolleyStation scoresheet。",
     "leagueCountry": "土耳其",
     "leagueCountryCode": "tr"
   },
   {
     "id": "serie-a1-brescia-busto-2026-11-29",
     "datetime": "2026-11-30T00:00:00+08:00",
-    "status": "upcoming",
+    "status": "final",
     "competition": "Serie A1",
     "home": "Banca Valsabbina Millenium Brescia",
     "away": "UYBA Busto Arsizio",
     "venue": "Palasport Jimmy George, Montichiari",
-    "score": null,
-    "setScores": null,
+    "score": "2-3",
+    "setScores": [
+      "26-24",
+      "20-25",
+      "15-25",
+      "25-20",
+      "13-15"
+    ],
     "broadcast": null,
     "japanPlayers": [
       "關菜々巳",
@@ -7876,28 +7891,51 @@
       "秋本美空"
     ],
     "gender": "women",
-    "playerStats": {},
-    "note": "意甲第11節；義 11/29 17:00 CET＝港 11/30 00:00＠Montichiari（官方 Lega／UYBA 日曆）",
+    "playerStats": {
+      "關菜々巳": {
+        "points": 5,
+        "note": "官方 tabellini Seki 5分（legavolleyfemminile.it）；戰報提及第3局發球ace"
+      },
+      "和田由紀子": {
+        "points": 30,
+        "note": "先發對角；官方 tabellini Wada 30分、MVP（legavolleyfemminile.it）"
+      },
+      "秋本美空": {
+        "points": 1,
+        "note": "先發，第2局起被 Grozer 換下；官方 tabellini Otomo 1分（legavolleyfemminile.it）"
+      }
+    },
+    "note": "意甲第11節完場；Brescia 主場 2-3 負 UYBA（26-24, 20-25, 15-25, 25-20, 13-15；146分鐘、1530人＠Palasport Jimmy George, Montichiari）。和田由紀子 30 分（MVP）、關菜々巳 5 分、秋本美空 1 分。來源：legavolleyfemminile.it 官方 tabellini／UYBA 戰報 2026-11-29。",
     "leagueCountry": "意大利",
     "leagueCountryCode": "it"
   },
   {
     "id": "superlega-monza-milano-2026-11-29",
     "datetime": "2026-11-30T00:00:00+08:00",
-    "status": "upcoming",
+    "status": "final",
     "competition": "SuperLega",
     "home": "Vero Volley Monza",
     "away": "Allianz Milano",
     "venue": "Opiquad Arena, Monza",
-    "score": null,
-    "setScores": null,
+    "score": "3-1",
+    "setScores": [
+      "21-25",
+      "25-23",
+      "25-23",
+      "25-19"
+    ],
     "broadcast": null,
     "japanPlayers": [
       "大塚達宣"
     ],
     "gender": "men",
-    "playerStats": {},
-    "note": "SuperLega 第7節；義 11/29 17:00 CET＝港 11/30 00:00＠Opiquad Arena 客場 Monza（Vero Volley 官方售票／legavolley.it 第7節節目；先前按 powervolleymilano.it 曆誤作 18:00／Arena di Monza）",
+    "playerStats": {
+      "大塚達宣": {
+        "points": 14,
+        "note": "先發；官方 tabellini Otsuka 14分（legavolley.it）"
+      }
+    },
+    "note": "SuperLega 第7節完場；Vero Volley Monza 主場 3-1 勝 Allianz Milano（21-25, 25-23, 25-23, 25-19；103分鐘＠Opiquad Arena）。大塚達宣先發 14 分。來源：legavolley.it 官方 tabellini 2026-11-29。",
     "leagueCountry": "意大利",
     "leagueCountryCode": "it"
   },
@@ -8980,20 +9018,29 @@
   {
     "id": "plusliga-chelm-zawiercie-2026-11-29",
     "datetime": "2026-11-29T22:00:00+08:00",
-    "status": "upcoming",
+    "status": "final",
     "competition": "PlusLiga",
     "home": "Podziemia Kredowe ChKS Chełm",
     "away": "Aluron CMC Warta Zawiercie",
     "venue": "HS MOSiR Chełm",
-    "score": null,
-    "setScores": null,
+    "score": "0-3",
+    "setScores": [
+      "22-25",
+      "18-25",
+      "22-25"
+    ],
     "broadcast": "Polsat Sport 1（波蘭 14:45 起）",
     "japanPlayers": [
       "今橋祐希"
     ],
     "gender": "men",
-    "playerStats": {},
-    "note": "PlusLiga 第9節；波蘭 11/29 15:00＝港 22:00＠HS MOSiR Chełm vs Zawiercie（mecze24 開波 15:00；teleman.pl 列 Polsat Sport 1 14:45 起）。今橋祐希列 Chełm 報名名單（二傳）。",
+    "playerStats": {
+      "今橋祐希": {
+        "points": 0,
+        "note": "先發二傳；0 分（TAURON Liga 官方 VolleyStation scoresheet；Kurier Lubelski 列先發）"
+      }
+    },
+    "note": "PlusLiga 第9節完場；Chełm 主場 0-3 負 Aluron CMC Warta Zawiercie（22-25, 18-25, 22-25；74分鐘、1500人＠HS MOSiR Chełm）。今橋祐希先發二傳 0 分。MVP Mateusz Bieniek 15 分。來源：TAURON Liga 官方場次／VolleyStation scoresheet、Polsat Sport。",
     "leagueCountry": "波蘭",
     "leagueCountryCode": "pl"
   },
@@ -11438,5 +11485,356 @@
     "note": "交流戦第10節 GAME2；SV公式／しらべ帳",
     "leagueCountry": "日本",
     "leagueCountryCode": "jp"
+  },
+  {
+    "id": "serie-a1-busto-macerata-2026-12-06",
+    "datetime": "2026-12-07T00:00:00+08:00",
+    "status": "upcoming",
+    "competition": "Serie A1",
+    "home": "UYBA Busto Arsizio",
+    "away": "CBF Balducci HR Macerata",
+    "venue": "E-Work Biella Forum, Biella",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "關菜々巳",
+      "和田由紀子",
+      "秋本美空"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "意甲第12節；義 12/06 17:00 CET＝港 12/07 00:00 主場對 Macerata＠E-Work Biella Forum（UYBA 官網日曆／Lega 戰報預告）",
+    "leagueCountry": "意大利",
+    "leagueCountryCode": "it"
+  },
+  {
+    "id": "serie-a1-milano-chieri-2026-12-06",
+    "datetime": "2026-12-07T01:00:00+08:00",
+    "status": "upcoming",
+    "competition": "Serie A1 (Women)",
+    "home": "Numia Vero Volley Milano",
+    "away": "Reale Mutua Fenera Chieri",
+    "venue": "Allianz Cloud, Milano",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "佐藤淑乃"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "意甲第12節；義 12/06 18:00 CET＝港 12/07 01:00 主場對 Chieri＠Allianz Cloud（Vero Volley 官方售票稿 2026-11-16）",
+    "leagueCountry": "意大利",
+    "leagueCountryCode": "it"
+  },
+  {
+    "id": "serie-a1-busto-cuneo-2026-12-09",
+    "datetime": "2026-12-10T03:30:00+08:00",
+    "status": "upcoming",
+    "competition": "Serie A1",
+    "home": "UYBA Busto Arsizio",
+    "away": "Granda Volley Cuneo",
+    "venue": "E-Work Biella Forum, Biella",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "關菜々巳",
+      "和田由紀子",
+      "秋本美空"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "意甲第13節；義 12/09 20:30 CET＝港 12/10 03:30 主場對 Cuneo＠E-Work Biella Forum（UYBA 官網日曆）",
+    "leagueCountry": "意大利",
+    "leagueCountryCode": "it"
+  },
+  {
+    "id": "serie-a1-novara-busto-2026-12-13",
+    "datetime": "2026-12-14T00:00:00+08:00",
+    "status": "upcoming",
+    "competition": "Serie A1",
+    "home": "Igor Gorgonzola Novara",
+    "away": "UYBA Busto Arsizio",
+    "venue": "Pala Igor, Novara",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "關菜々巳",
+      "和田由紀子",
+      "秋本美空"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "意甲迴合第1節；義 12/13 17:00 CET＝港 12/14 00:00 客場 Novara＠Pala Igor（UYBA 官網日曆）",
+    "leagueCountry": "意大利",
+    "leagueCountryCode": "it"
+  },
+  {
+    "id": "serie-a1-busto-imoco-2026-12-20",
+    "datetime": "2026-12-20T22:00:00+08:00",
+    "status": "upcoming",
+    "competition": "Serie A1",
+    "home": "UYBA Busto Arsizio",
+    "away": "Prosecco Doc A.Carraro Imoco Conegliano",
+    "venue": "E-Work Biella Forum, Biella",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "關菜々巳",
+      "和田由紀子",
+      "秋本美空"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "意甲迴合第2節；義 12/20 15:00 CET＝港 22:00 主場對 Imoco＠E-Work Biella Forum（UYBA 官網日曆）",
+    "leagueCountry": "意大利",
+    "leagueCountryCode": "it"
+  },
+  {
+    "id": "serie-a1-bergamo-busto-2026-12-26",
+    "datetime": "2026-12-27T03:00:00+08:00",
+    "status": "upcoming",
+    "competition": "Serie A1",
+    "home": "ChorusLife Volley Bergamo",
+    "away": "UYBA Busto Arsizio",
+    "venue": "Choruslife Arena, Bergamo",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "關菜々巳",
+      "和田由紀子",
+      "秋本美空"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "意甲迴合第3節；義 12/26 20:00 CET＝港 12/27 03:00 客場 Bergamo＠Choruslife Arena（UYBA 官網日曆）",
+    "leagueCountry": "意大利",
+    "leagueCountryCode": "it"
+  },
+  {
+    "id": "serie-a1-talmassons-busto-2027-01-06",
+    "datetime": "2027-01-07T00:00:00+08:00",
+    "status": "upcoming",
+    "competition": "Serie A1",
+    "home": "Cda Volley Talmassons Fvg",
+    "away": "UYBA Busto Arsizio",
+    "venue": "Palazzetto Dello Sport, Latisana",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "關菜々巳",
+      "和田由紀子",
+      "秋本美空"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "意甲迴合第4節；義 1/06 17:00 CET＝港 1/07 00:00 客場 Talmassons＠Palazzetto Dello Sport, Latisana（UYBA 官網日曆）",
+    "leagueCountry": "意大利",
+    "leagueCountryCode": "it"
+  },
+  {
+    "id": "serie-a1-busto-milano-2027-01-10",
+    "datetime": "2027-01-11T01:00:00+08:00",
+    "status": "upcoming",
+    "competition": "Serie A1",
+    "home": "UYBA Busto Arsizio",
+    "away": "Numia Vero Volley Milano",
+    "venue": "E-Work Biella Forum, Biella",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "關菜々巳",
+      "和田由紀子",
+      "秋本美空",
+      "佐藤淑乃"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "意甲迴合第5節；義 1/10 18:00 CET＝港 1/11 01:00 主場對 Milano＠E-Work Biella Forum（UYBA 官網日曆）",
+    "leagueCountry": "意大利",
+    "leagueCountryCode": "it"
+  },
+  {
+    "id": "serie-a1-busto-chieri-2027-01-17",
+    "datetime": "2027-01-18T00:00:00+08:00",
+    "status": "upcoming",
+    "competition": "Serie A1",
+    "home": "UYBA Busto Arsizio",
+    "away": "Reale Mutua Fenera Chieri",
+    "venue": "E-Work Biella Forum, Biella",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "關菜々巳",
+      "和田由紀子",
+      "秋本美空"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "意甲迴合第6節；義 1/17 17:00 CET＝港 1/18 00:00 主場對 Chieri＠E-Work Biella Forum（UYBA 官網日曆）",
+    "leagueCountry": "意大利",
+    "leagueCountryCode": "it"
+  },
+  {
+    "id": "serie-a1-busto-consolini-2027-01-24",
+    "datetime": "2027-01-25T00:00:00+08:00",
+    "status": "upcoming",
+    "competition": "Serie A1",
+    "home": "UYBA Busto Arsizio",
+    "away": "Omag Consolini Volley 1907",
+    "venue": "E-Work Biella Forum, Biella",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "關菜々巳",
+      "和田由紀子",
+      "秋本美空"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "意甲迴合第7節；義 1/24 17:00 CET＝港 1/25 00:00 主場對 Consolini＠E-Work Biella Forum（UYBA 官網日曆）",
+    "leagueCountry": "意大利",
+    "leagueCountryCode": "it"
+  },
+  {
+    "id": "serie-a1-vallefoglia-busto-2027-01-31",
+    "datetime": "2027-02-01T00:00:00+08:00",
+    "status": "upcoming",
+    "competition": "Serie A1",
+    "home": "Megabox Ond. Savio Vallefoglia",
+    "away": "UYBA Busto Arsizio",
+    "venue": "Pala Megabox, Pesaro",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "關菜々巳",
+      "和田由紀子",
+      "秋本美空"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "意甲迴合第8節；義 1/31 17:00 CET＝港 2/01 00:00 客場 Vallefoglia＠Pala Megabox, Pesaro（UYBA 官網日曆）",
+    "leagueCountry": "意大利",
+    "leagueCountryCode": "it"
+  },
+  {
+    "id": "serie-a1-busto-scandicci-2027-02-07",
+    "datetime": "2027-02-08T00:00:00+08:00",
+    "status": "upcoming",
+    "competition": "Serie A1",
+    "home": "UYBA Busto Arsizio",
+    "away": "Savino Del Bene Scandicci",
+    "venue": "E-Work Biella Forum, Biella",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "關菜々巳",
+      "和田由紀子",
+      "秋本美空"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "意甲迴合第9節；義 2/07 17:00 CET＝港 2/08 00:00 主場對 Scandicci＠E-Work Biella Forum（UYBA 官網日曆）",
+    "leagueCountry": "意大利",
+    "leagueCountryCode": "it"
+  },
+  {
+    "id": "serie-a1-firenze-busto-2027-02-21",
+    "datetime": "2027-02-22T00:00:00+08:00",
+    "status": "upcoming",
+    "competition": "Serie A1",
+    "home": "Il Bisonte Firenze",
+    "away": "UYBA Busto Arsizio",
+    "venue": "Pala BigMat, Firenze",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "關菜々巳",
+      "和田由紀子",
+      "秋本美空"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "意甲迴合第10節；義 2/21 17:00 CET＝港 2/22 00:00 客場 Firenze＠Pala BigMat（UYBA 官網日曆）",
+    "leagueCountry": "意大利",
+    "leagueCountryCode": "it"
+  },
+  {
+    "id": "serie-a1-busto-brescia-2027-02-28",
+    "datetime": "2027-03-01T00:00:00+08:00",
+    "status": "upcoming",
+    "competition": "Serie A1",
+    "home": "UYBA Busto Arsizio",
+    "away": "Banca Valsabbina Millenium Brescia",
+    "venue": "E-Work Biella Forum, Biella",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "關菜々巳",
+      "和田由紀子",
+      "秋本美空"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "意甲迴合第11節；義 2/28 17:00 CET＝港 3/01 00:00 主場對 Brescia＠E-Work Biella Forum（UYBA 官網日曆）",
+    "leagueCountry": "意大利",
+    "leagueCountryCode": "it"
+  },
+  {
+    "id": "serie-a1-macerata-busto-2027-03-07",
+    "datetime": "2027-03-08T00:00:00+08:00",
+    "status": "upcoming",
+    "competition": "Serie A1",
+    "home": "CBF Balducci HR Macerata",
+    "away": "UYBA Busto Arsizio",
+    "venue": "Fontescodella, Macerata",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "關菜々巳",
+      "和田由紀子",
+      "秋本美空"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "意甲迴合第12節；義 3/07 17:00 CET＝港 3/08 00:00 客場 Macerata＠Fontescodella（UYBA 官網日曆）",
+    "leagueCountry": "意大利",
+    "leagueCountryCode": "it"
+  },
+  {
+    "id": "serie-a1-cuneo-busto-2027-03-14",
+    "datetime": "2027-03-15T00:00:00+08:00",
+    "status": "upcoming",
+    "competition": "Serie A1",
+    "home": "Granda Volley Cuneo",
+    "away": "UYBA Busto Arsizio",
+    "venue": "Palazzo Dello Sport, Cuneo",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "關菜々巳",
+      "和田由紀子",
+      "秋本美空"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "意甲迴合第13節；義 3/14 17:00 CET＝港 3/15 00:00 客場 Cuneo＠Palazzo Dello Sport（UYBA 官網日曆）",
+    "leagueCountry": "意大利",
+    "leagueCountryCode": "it"
   }
 ]
