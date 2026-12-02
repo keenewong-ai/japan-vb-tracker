@@ -10296,20 +10296,29 @@
   {
     "id": "cev-cl-vasas-milano-2026-12-01",
     "datetime": "2026-12-02T01:30:00+08:00",
-    "status": "upcoming",
+    "status": "final",
     "competition": "CEV Champions League (Women)",
     "home": "Vasas Óbuda Budapest",
     "away": "Numia Vero Volley Milano",
     "venue": "ÉRD Aréna, Érd",
-    "score": null,
-    "setScores": null,
+    "score": "0-3",
+    "setScores": [
+      "22-25",
+      "16-25",
+      "17-25"
+    ],
     "broadcast": null,
     "japanPlayers": [
       "佐藤淑乃"
     ],
     "gender": "women",
-    "playerStats": {},
-    "note": "CEV CL Pool C 客場；匈 12/01 18:30 CET＝港 12/02 01:30＠ÉRD Aréna, Érd（Velencei út 39-41, 2030；容量 2,300）vs Vasas Óbuda Budapest（CEV 官方 match centre CLVW 40 確認場地同地址；volleyball.it 引 CEV 裁判任命／Wikipedia 賽程確認開波時間）。",
+    "playerStats": {
+      "佐藤淑乃": {
+        "points": 8,
+        "note": "先發出戰；8 分（Vero Volley 官方戰報 tabellino／volleyball.it tabellino 均列 Sato 8）"
+      }
+    },
+    "note": "CEV CL Pool C 完場；Vasas Óbuda Budapest 主場 0-3 負 Numia Vero Volley Milano（22-25, 16-25, 17-25；70分鐘＠ÉRD Aréna, Érd；觀眾 1,435）。佐藤淑乃先發、8 分。MVP Francesca Bosio。來源：CEV 官方戰報 2026-12-01／Vero Volley 官方戰報／volleyball.it tabellino。",
     "leagueCountry": "歐洲",
     "leagueCountryCode": "eu"
   },
