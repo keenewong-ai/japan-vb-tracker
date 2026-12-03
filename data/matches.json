@@ -8110,16 +8110,27 @@
     "leagueCountryCode": "tr"
   },
   {
-    "status": "upcoming",
+    "status": "final",
     "competition": "SuperLega",
-    "score": null,
-    "setScores": null,
+    "score": "1-3",
+    "setScores": [
+      "23-25",
+      "25-19",
+      "22-25",
+      "19-25"
+    ],
     "broadcast": null,
     "japanPlayers": [
       "大塚達宣"
     ],
     "gender": "men",
-    "playerStats": {},
+    "playerStats": {
+      "大塚達宣": {
+        "points": 21,
+        "blocks": 2,
+        "note": "先發出戰打滿4局；21分（攻擊18＋攔網2＋發球ace1）；攻擊32次成功率56%。來源：legavolley.it 官方 tabellino"
+      }
+    },
     "leagueCountry": "意大利",
     "leagueCountryCode": "it",
     "id": "superlega-milano-perugia-2026-12-02",
@@ -8127,7 +8138,7 @@
     "home": "Allianz Milano",
     "away": "Sir Susa Scai Perugia",
     "venue": "Allianz Cloud, Milano",
-    "note": "SuperLega 第8節；義 12/2 20:00 CET＝港 12/3 03:00＠Allianz Cloud vs Perugia（powervolleymilano.it 官方曆）"
+    "note": "SuperLega 第8節完場；Allianz Milano 主場 1-3 負 Sir Susa Scai Perugia（23-25, 25-19, 22-25, 19-25；1小時57分＠Allianz Cloud；觀眾 2,681）。大塚達宣先發打滿4局 21 分（今季意甲個人最佳）。MVP Kamil Semeniuk 18 分。來源：legavolley.it 官方戰報／tabellino 2026-12-02。"
   },
   {
     "status": "upcoming",
@@ -9047,20 +9058,30 @@
   {
     "id": "plusliga-zaksa-chelm-2026-12-02",
     "datetime": "2026-12-03T00:30:00+08:00",
-    "status": "upcoming",
+    "status": "final",
     "competition": "PlusLiga",
     "home": "ZAKSA Kędzierzyn-Koźle",
     "away": "Podziemia Kredowe ChKS Chełm",
     "venue": "HWS Azoty im. K. Pietrzyka, Kędzierzyn-Koźle",
-    "score": null,
-    "setScores": null,
+    "score": "3-1",
+    "setScores": [
+      "25-21",
+      "22-25",
+      "25-20",
+      "25-18"
+    ],
     "broadcast": "Polsat Sport 1（波蘭 17:20 起）",
     "japanPlayers": [
       "今橋祐希"
     ],
     "gender": "men",
-    "playerStats": {},
-    "note": "PlusLiga 第8節；波蘭 12/02 17:30＝港 12/03 00:30＠HWS Azoty im. K. Pietrzyka vs Chełm（TAURON Liga 官方賽程 PDF 2026-11-19 確認開波時間；teleman.pl 列 Polsat Sport 1 17:20 起）。今橋祐希列 Chełm 報名名單（二傳）。",
+    "playerStats": {
+      "今橋祐希": {
+        "points": 0,
+        "note": "先發二傳打滿4局，0分；27次助攻（助攻率49.1%），發球失誤1（Polsat Sport 先發名單／mecze24 積分／VBLineup 逐場表）"
+      }
+    },
+    "note": "PlusLiga 第8節完場；ZAKSA Kędzierzyn-Koźle 主場 3-1 勝 Podziemia Kredowe ChKS Chełm（25-21, 22-25, 25-20, 25-18；118分鐘＠HWS Azoty im. K. Pietrzyka）。今橋祐希先發二傳打滿4局，0分。ZAKSA 最高分 Remigiusz Kapica 23 分。來源：Polsat Sport 戰報 2026-12-02／mecze24 積分表。",
     "leagueCountry": "波蘭",
     "leagueCountryCode": "pl"
   },
@@ -9806,20 +9827,29 @@
   {
     "id": "cev-cl-eczacibasi-tovuz-2026-12-02",
     "datetime": "2026-12-03T00:30:00+08:00",
-    "status": "upcoming",
+    "status": "final",
     "competition": "CEV Champions League (Women)",
     "home": "Eczacıbaşı Peron İstanbul",
     "away": "Turan Tovuz",
     "venue": "Eczacıbaşı Spor Kulübü HDI Sigorta Spor Salonu, İstanbul",
-    "score": null,
-    "setScores": null,
+    "score": "3-0",
+    "setScores": [
+      "25-20",
+      "25-15",
+      "25-16"
+    ],
     "broadcast": "TRT Spor Yıldız",
     "japanPlayers": [
       "石川真佑"
     ],
     "gender": "women",
-    "playerStats": {},
-    "note": "CEV CL Pool D；土耳其 12/02 19:30＝港 12/03 00:30 主場對 Turan Tovuz（volleyball.it 引 CEV 裁判任命／Wikipedia 賽程／womanleagues 19:30 GMT+3）。原誤記為 2027-01-12 18:00，已按官方賽程更正。轉播 TRT Spor Yıldız（TVF 官方稿 2026-11-30）。",
+    "playerStats": {
+      "石川真佑": {
+        "points": 0,
+        "note": "替補出戰三局，0分；接發球7次（正面率71%、到位率71%）。來源：CEV 官方戰報 tabellino（MatchStatistics ID=87424）；Fanatik 先發名單列為替補"
+      }
+    },
+    "note": "CEV CL Pool D 完場；Eczacıbaşı Peron İstanbul 主場 3-0 勝 Turan Tovuz（25-20, 25-15, 25-16；69分鐘＠Eczacıbaşı Spor Kulübü HDI Sigorta Spor Salonu；觀眾 2,050）。石川真佑替補出戰三局、0分。MVP Camilla Weitzel。來源：CEV 官方戰報 2026-12-02／TVF 官方稿／Fanatik 名單。",
     "leagueCountry": "土耳其",
     "leagueCountryCode": "tr"
   },
