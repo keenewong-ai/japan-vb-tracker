@@ -10355,20 +10355,24 @@
   {
     "id": "cev-cl-levallois-fener-2026-12-03",
     "datetime": "2026-12-04T03:00:00+08:00",
-    "status": "upcoming",
+    "status": "final",
     "competition": "CEV Champions League (Women)",
     "home": "Levallois Paris Saint-Cloud",
     "away": "Fenerbahçe Medicana",
-    "venue": null,
-    "score": null,
-    "setScores": null,
+    "venue": "Palais des sports Marcel Cerdan, Levallois-Perret",
+    "score": "0-3",
+    "setScores": [
+      "13-25",
+      "18-25",
+      "20-25"
+    ],
     "broadcast": "TRT Spor Yıldız",
     "japanPlayers": [
       "宮部愛芽世"
     ],
     "gender": "women",
     "playerStats": {},
-    "note": "CEV CL Pool C；法 12/03 20:00 CET＝港 12/04 03:00 主場對 Fenerbahçe Medicana（volleyball.it 引 CEV 裁判任命／Wikipedia 賽程）。轉播 TRT Spor Yıldız（TVF 官方稿 2026-11-30）。",
+    "note": "CEV CL Pool C 完場；Levallois Paris Saint-Cloud 主場 0-3 負 Fenerbahçe Medicana（13-25, 18-25, 20-25；77分鐘＠Palais des sports Marcel Cerdan, Levallois-Perret；觀眾 2,127）。宮部愛芽世今場未見公式登錄（CEV MatchStatistics ID=87395 名單無其名），個人數據不記入。MVP Ana Cristina（13分）；最高分 Melissa Vargas 16分。來源：CEV 官方戰報 2026-12-03／Fenerbahçe 官網。",
     "leagueCountry": "歐洲",
     "leagueCountryCode": "eu"
   },
