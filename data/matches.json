@@ -8145,7 +8145,7 @@
     "competition": "SuperLega",
     "score": null,
     "setScores": null,
-    "broadcast": null,
+    "broadcast": "DAZN／VBTV",
     "japanPlayers": [
       "大塚達宣"
     ],
@@ -8154,18 +8154,18 @@
     "leagueCountry": "意大利",
     "leagueCountryCode": "it",
     "id": "superlega-pordenone-milano-2026-12-06",
-    "datetime": "2026-12-07T01:00:00+08:00",
+    "datetime": "2026-12-09T01:00:00+08:00",
     "home": "Tinet Prata di Pordenone",
     "away": "Allianz Milano",
     "venue": "Palasport Crisafulli, Pordenone",
-    "note": "SuperLega 第9節；義 12/6 18:00 CET＝港 12/7 01:00 客場 Pordenone（powervolleymilano.it 官方曆）"
+    "note": "SuperLega 第9節；義 12/8 18:00 CET＝港 12/9 01:00 客場 Pordenone＠Palasport Crisafulli（powervolleymilano.it 官方曆／Lega Pallavolo 官方 schedule-tv 確認日期由 12/6 改為 12/8；轉播 DAZN／VBTV）。"
   },
   {
     "status": "upcoming",
     "competition": "SuperLega",
     "score": null,
     "setScores": null,
-    "broadcast": null,
+    "broadcast": "DAZN／Rai Sport／VBTV",
     "japanPlayers": [
       "大塚達宣"
     ],
@@ -8178,14 +8178,14 @@
     "home": "Allianz Milano",
     "away": "Gas Sales Bluenergy Piacenza",
     "venue": "Allianz Cloud, Milano",
-    "note": "SuperLega 第10節；義 12/13 18:00 CET＝港 12/14 01:00＠Allianz Cloud vs Piacenza（powervolleymilano.it 官方曆）"
+    "note": "SuperLega 第10節；義 12/13 18:00 CET＝港 12/14 01:00＠Allianz Cloud vs Piacenza（powervolleymilano.it 官方曆）；轉播 DAZN／Rai Sport／VBTV（Lega Pallavolo 官方 schedule-tv）。"
   },
   {
     "status": "upcoming",
     "competition": "SuperLega",
     "score": null,
     "setScores": null,
-    "broadcast": null,
+    "broadcast": "Rai Sport／VBTV",
     "japanPlayers": [
       "大塚達宣"
     ],
@@ -8198,7 +8198,7 @@
     "home": "Valsa Group Modena",
     "away": "Allianz Milano",
     "venue": "PalaSport G.Panini, Modena",
-    "note": "SuperLega 第11節；義 12/20 18:00 CET＝港 12/21 01:00 客場 Modena（powervolleymilano.it 官方曆）"
+    "note": "SuperLega 第11節；義 12/20 18:00 CET＝港 12/21 01:00 客場 Modena（powervolleymilano.it 官方曆）；轉播 Rai Sport／VBTV（Lega Pallavolo 官方 schedule-tv）。"
   },
   {
     "status": "upcoming",
@@ -11879,5 +11879,122 @@
     "note": "意甲迴合第13節；義 3/14 17:00 CET＝港 3/15 00:00 客場 Cuneo＠Palazzo Dello Sport（UYBA 官網日曆）",
     "leagueCountry": "意大利",
     "leagueCountryCode": "it"
+  },
+  {
+    "id": "ligue-a-vandoeuvre-levallois-2026-12-12",
+    "datetime": "2026-12-13T02:30:00+08:00",
+    "status": "upcoming",
+    "competition": "Ligue A (Women)",
+    "home": "Vandoeuvre-Nancy",
+    "away": "Levallois Paris Saint-Cloud",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "宮部愛芽世"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "法甲女第12節；法 12/12 19:30 CET＝港 12/13 02:30 客場 vs Vandoeuvre-Nancy（Sport365 賽程表／JDS 活動頁 2026-11-27 更新）。",
+    "leagueCountry": "法國",
+    "leagueCountryCode": "fr"
+  },
+  {
+    "id": "ligue-a-levallois-evreux-2026-12-19",
+    "datetime": "2026-12-20T03:00:00+08:00",
+    "status": "upcoming",
+    "competition": "Ligue A (Women)",
+    "home": "Levallois Paris Saint-Cloud",
+    "away": "Évreux Volley-Ball",
+    "venue": "Palais des Sports Marcel Cerdan, Levallois-Perret",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "宮部愛芽世"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "法甲女第13節；法 12/19 20:00 CET＝港 12/20 03:00 主場 vs Évreux（Sport365 賽程表／JDS 活動頁 2026-11-27 更新）。",
+    "leagueCountry": "法國",
+    "leagueCountryCode": "fr"
+  },
+  {
+    "id": "ligue-a-evreux-levallois-2026-12-22",
+    "datetime": "2026-12-23T03:00:00+08:00",
+    "status": "upcoming",
+    "competition": "Ligue A (Women)",
+    "home": "Évreux Volley-Ball",
+    "away": "Levallois Paris Saint-Cloud",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "宮部愛芽世"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "法甲女第14節；法 12/22 20:00 CET＝港 12/23 03:00 客場 vs Évreux（Sport365 賽程表）。",
+    "leagueCountry": "法國",
+    "leagueCountryCode": "fr"
+  },
+  {
+    "id": "ligue-a-levallois-chamalieres-2026-12-29",
+    "datetime": "2026-12-30T03:00:00+08:00",
+    "status": "upcoming",
+    "competition": "Ligue A (Women)",
+    "home": "Levallois Paris Saint-Cloud",
+    "away": "Chamalières",
+    "venue": "Palais des Sports Marcel Cerdan, Levallois-Perret",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "宮部愛芽世"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "法甲女第15節；法 12/29 20:00 CET＝港 12/30 03:00 主場 vs Chamalières（Sport365 賽程表）。",
+    "leagueCountry": "法國",
+    "leagueCountryCode": "fr"
+  },
+  {
+    "id": "ligue-a-levallois-beziers-2027-01-09",
+    "datetime": "2027-01-10T02:00:00+08:00",
+    "status": "upcoming",
+    "competition": "Ligue A (Women)",
+    "home": "Levallois Paris Saint-Cloud",
+    "away": "Béziers Volley",
+    "venue": "Palais des Sports Marcel Cerdan, Levallois-Perret",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "宮部愛芽世"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "法甲女第16節；法 1/9 19:00 CET＝港 1/10 02:00 主場 vs Béziers（Sport365 賽程表）。",
+    "leagueCountry": "法國",
+    "leagueCountryCode": "fr"
+  },
+  {
+    "id": "ligue-a-franceavenir-levallois-2027-01-16",
+    "datetime": "2027-01-16T21:00:00+08:00",
+    "status": "upcoming",
+    "competition": "Ligue A (Women)",
+    "home": "France Avenir",
+    "away": "Levallois Paris Saint-Cloud",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "宮部愛芽世"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "法甲女第17節；法 1/16 14:00 CET＝港 21:00 客場 vs France Avenir（Sport365 賽程表）。",
+    "leagueCountry": "法國",
+    "leagueCountryCode": "fr"
   }
 ]
