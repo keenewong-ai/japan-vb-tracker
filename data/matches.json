@@ -8569,21 +8569,36 @@
   {
     "id": "sv-men-tokyo-voreas-2026-12-05",
     "datetime": "2026-12-05T14:05:00+08:00",
-    "status": "upcoming",
+    "status": "final",
     "competition": "SV.LEAGUE MEN",
     "home": "東京グレートベアーズ",
     "away": "ヴォレアス北海道",
     "venue": "国立代々木競技場第一体育館",
-    "score": null,
-    "setScores": null,
+    "score": "2-3",
+    "setScores": [
+      "21-25",
+      "13-25",
+      "25-22",
+      "25-21",
+      "12-15"
+    ],
     "broadcast": "J SPORTSオンデマンド",
     "japanPlayers": [
       "村山豪",
       "後藤陸翔"
     ],
     "gender": "men",
-    "playerStats": {},
-    "note": "第7節 GAME1；SV公式",
+    "playerStats": {
+      "後藤陸翔": {
+        "points": 20,
+        "note": "先發出戰5局；攻擊18＋攔網1＋發球ace1（攻擊28打／18成功／0失敗、決定率64.29%；接發15次、成功率63.3%；公式 match/detail/38042）"
+      },
+      "村山豪": {
+        "points": 6,
+        "note": "先發出戰第3、4、5局；攻擊5＋攔網1＋發球ace0（攻擊8打／5成功／1失敗、決定率62.50%；公式 match/detail/38042）"
+      }
+    },
+    "note": "SV男子第7節 GAME1完場；東京グレートベアーズ 主場 2-3 負 ヴォレアス北海道（21-25, 13-25, 25-22, 25-21, 12-15；官方 match/detail/38042）。後藤陸翔先發打滿5局 20 分（攻擊18＋攔網1＋發球ace1），村山豪先發第3–5局 6 分。",
     "leagueCountry": "日本",
     "leagueCountryCode": "jp"
   },
@@ -8611,13 +8626,18 @@
   {
     "id": "sv-men-hiroshima-suntory-2026-12-05",
     "datetime": "2026-12-05T14:05:00+08:00",
-    "status": "upcoming",
+    "status": "final",
     "competition": "SV.LEAGUE MEN",
     "home": "広島サンダーズ",
     "away": "サントリーサンバーズ大阪",
     "venue": "エフピコアリーナふくやま",
-    "score": null,
-    "setScores": null,
+    "score": "1-3",
+    "setScores": [
+      "23-25",
+      "19-25",
+      "25-23",
+      "27-29"
+    ],
     "broadcast": "J SPORTS 3／J SPORTSオンデマンド",
     "japanPlayers": [
       "新井雄大",
@@ -8629,8 +8649,29 @@
       "下川諒"
     ],
     "gender": "men",
-    "playerStats": {},
-    "note": "第7節 GAME1；SV公式",
+    "playerStats": {
+      "三輪大将": {
+        "points": 9,
+        "note": "先發出戰4局；攻擊9＋攔網0＋發球ace0（攻擊15打／9成功／2失敗、決定率60.00%；接發5次、成功率50.0%；公式 match/detail/38048）"
+      },
+      "新井雄大": {
+        "points": 7,
+        "note": "先發出戰第1、2局；攻擊7＋攔網0＋發球ace0（攻擊20打／7成功／3失敗、決定率35.00%；接發10次、成功率50.0%；公式 match/detail/38048）"
+      },
+      "西本圭吾": {
+        "points": 3,
+        "note": "先發出戰4局；攻擊0＋攔網2＋發球ace1（攻擊4打／0成功／0失敗、決定率0.00%；公式 match/detail/38048）"
+      },
+      "永露元稀": {
+        "points": 0,
+        "note": "先發出戰第1、2局；攻擊0＋攔網0＋發球ace0（公式 match/detail/38048）"
+      },
+      "下川諒": {
+        "points": 0,
+        "note": "公式登錄、未出場（公式 match/detail/38048）"
+      }
+    },
+    "note": "SV男子第7節 GAME1完場；広島サンダーズ 主場 1-3 負 サントリーサンバーズ大阪（23-25, 19-25, 25-23, 27-29；官方 match/detail/38048）。三輪大将先發打滿4局 9 分，新井雄大先發第1、2局 7 分，西本圭吾 3 分，永露元稀先發第1、2局 0 分；下川諒登錄未出場。小野寺太志、高木啓士郎未見於官方本場名單。",
     "leagueCountry": "日本",
     "leagueCountryCode": "jp"
   },
@@ -8663,20 +8704,30 @@
   {
     "id": "sv-men-kagoshima-sakai-2026-12-05",
     "datetime": "2026-12-05T14:05:00+08:00",
-    "status": "upcoming",
+    "status": "final",
     "competition": "SV.LEAGUE MEN",
     "home": "フラーゴラッド鹿児島",
     "away": "日本製鉄堺ブレイザーズ",
     "venue": "Fアリーナいちき串木野",
-    "score": null,
-    "setScores": null,
+    "score": "1-3",
+    "setScores": [
+      "24-26",
+      "19-25",
+      "26-24",
+      "18-25"
+    ],
     "broadcast": "J SPORTSオンデマンド",
     "japanPlayers": [
       "大宅真樹"
     ],
     "gender": "men",
-    "playerStats": {},
-    "note": "第7節 GAME1；SV公式",
+    "playerStats": {
+      "大宅真樹": {
+        "points": 3,
+        "note": "先發出戰4局；攻擊0＋攔網2＋發球ace1（攻擊1打／0成功／0失敗、決定率0.00%；公式 match/detail/38050）"
+      }
+    },
+    "note": "SV男子第7節 GAME1完場；フラーゴラッド鹿児島 主場 1-3 負 日本製鉄堺ブレイザーズ（24-26, 19-25, 26-24, 18-25；官方 match/detail/38050）。大宅真樹先發打滿4局 3 分（攔網2＋發球ace1）。",
     "leagueCountry": "日本",
     "leagueCountryCode": "jp"
   },
@@ -8703,13 +8754,19 @@
   {
     "id": "sv-men-wd-toray-2026-12-05",
     "datetime": "2026-12-05T14:35:00+08:00",
-    "status": "upcoming",
+    "status": "final",
     "competition": "SV.LEAGUE MEN",
     "home": "ウルフドッグス名古屋",
     "away": "東レアローズ静岡",
     "venue": "エントリオ",
-    "score": null,
-    "setScores": null,
+    "score": "3-2",
+    "setScores": [
+      "18-25",
+      "25-22",
+      "29-27",
+      "22-25",
+      "15-12"
+    ],
     "broadcast": "J SPORTSオンデマンド",
     "japanPlayers": [
       "深津英臣",
@@ -8720,8 +8777,25 @@
       "藤中颯志"
     ],
     "gender": "men",
-    "playerStats": {},
-    "note": "第7節 GAME1；SV公式",
+    "playerStats": {
+      "深津英臣": {
+        "points": 1,
+        "note": "先發出戰5局；攻擊0＋攔網1＋發球ace0（攻擊1打／0成功／0失敗、決定率0.00%；公式 match/detail/38044）"
+      },
+      "山崎彰都": {
+        "points": 16,
+        "note": "先發出戰第2、3、4、5局；攻擊14＋攔網1＋發球ace1（攻擊26打／14成功／1失敗、決定率53.85%；接發7次、成功率28.6%；公式 match/detail/38044）"
+      },
+      "山田大貴": {
+        "points": 22,
+        "note": "先發出戰5局；攻擊19＋攔網2＋發球ace1（攻擊32打／19成功／3失敗、決定率59.38%；公式 match/detail/38044）"
+      },
+      "藤中颯志": {
+        "points": 0,
+        "note": "以自由人出戰5局；攻擊0＋攔網0＋發球ace0（接發23次、成功率43.5%；公式 match/detail/38044）"
+      }
+    },
+    "note": "SV男子第7節 GAME1完場；ウルフドッグス名古屋 主場 3-2 勝 東レアローズ静岡（18-25, 25-22, 29-27, 22-25, 15-12；官方 match/detail/38044）。山崎彰都先發第2–5局 16 分，深津英臣先發打滿5局 1 分；山田大貴先發打滿5局 22 分，藤中颯志以自由人打滿5局 0 分。宮浦健人、佐藤駿一郎未見於官方本場名單。",
     "leagueCountry": "日本",
     "leagueCountryCode": "jp"
   },
@@ -8753,13 +8827,17 @@
   {
     "id": "sv-men-osaka-b-stings-2026-12-05",
     "datetime": "2026-12-05T18:05:00+08:00",
-    "status": "upcoming",
+    "status": "final",
     "competition": "SV.LEAGUE MEN",
     "home": "大阪ブルテオン",
     "away": "ジェイテクトSTINGS愛知",
     "venue": "GLION ARENA KOBE",
-    "score": null,
-    "setScores": null,
+    "score": "3-0",
+    "setScores": [
+      "25-17",
+      "25-16",
+      "25-22"
+    ],
     "broadcast": "フジテレビTWO／J SPORTSオンデマンド",
     "japanPlayers": [
       "西田有志",
@@ -8773,8 +8851,45 @@
       "高橋慶帆"
     ],
     "gender": "men",
-    "playerStats": {},
-    "note": "第7節 GAME1；SV公式",
+    "playerStats": {
+      "西田有志": {
+        "points": 19,
+        "note": "先發出戰3局；攻擊13＋攔網3＋發球ace3（攻擊23打／13成功／0失敗、決定率56.52%；公式 match/detail/38046）"
+      },
+      "富田将馬": {
+        "points": 10,
+        "note": "先發出戰3局；攻擊6＋攔網1＋發球ace3（攻擊14打／6成功／1失敗、決定率42.86%；接發20次、成功率32.5%；公式 match/detail/38046）"
+      },
+      "甲斐優斗": {
+        "points": 9,
+        "note": "先發出戰3局；攻擊7＋攔網1＋發球ace1（攻擊16打／7成功／0失敗、決定率43.75%；接發14次、成功率35.7%；公式 match/detail/38046）"
+      },
+      "エバデダン・ラリー": {
+        "points": 5,
+        "note": "先發出戰3局；攻擊4＋攔網0＋發球ace1（攻擊6打／4成功／0失敗、決定率66.67%；公式 match/detail/38046）"
+      },
+      "高橋慶帆": {
+        "points": 1,
+        "note": "先發出戰第2、3局；攻擊1＋攔網0＋發球ace0（攻擊3打／1成功／0失敗、決定率33.33%；公式 match/detail/38046）"
+      },
+      "山本智大": {
+        "points": 0,
+        "note": "以自由人出戰3局；攻擊0＋攔網0＋發球ace0（接發8次、成功率43.8%；公式 match/detail/38046）"
+      },
+      "山内晶大": {
+        "points": 0,
+        "note": "公式登錄、未出場（公式 match/detail/38046）"
+      },
+      "西山大翔": {
+        "points": 0,
+        "note": "公式登錄、未出場（公式 match/detail/38046）"
+      },
+      "西川馨太郎": {
+        "points": 0,
+        "note": "公式登錄、未出場（公式 match/detail/38046）"
+      }
+    },
+    "note": "SV男子第7節 GAME1完場；大阪ブルテオン 主場 3-0 勝 ジェイテクトSTINGS愛知（25-17, 25-16, 25-22；官方 match/detail/38046）。西田有志先發打滿3局 19 分，富田将馬 10 分，甲斐優斗 9 分，エバデダン・ラリー 5 分，山本智大以自由人打滿3局 0 分；山内晶大、西山大翔、西川馨太郎登錄未出場。高橋慶帆先發第2、3局 1 分。",
     "leagueCountry": "日本",
     "leagueCountryCode": "jp"
   },
@@ -8809,13 +8924,18 @@
   {
     "id": "sv-women-gunma-hisamitsu-2026-12-05",
     "datetime": "2026-12-05T13:05:00+08:00",
-    "status": "upcoming",
+    "status": "final",
     "competition": "SV.LEAGUE WOMEN",
     "home": "群馬グリーンウイングス",
     "away": "SAGA久光スプリングス",
     "venue": "高崎アリーナ",
-    "score": null,
-    "setScores": null,
+    "score": "1-3",
+    "setScores": [
+      "23-25",
+      "25-20",
+      "26-28",
+      "15-25"
+    ],
     "broadcast": "J SPORTSオンデマンド",
     "japanPlayers": [
       "島村春世",
@@ -8827,8 +8947,37 @@
       "西村弥菜美"
     ],
     "gender": "women",
-    "playerStats": {},
-    "note": "交流戦第8節 GAME1；SV公式",
+    "playerStats": {
+      "志摩美古都": {
+        "points": 12,
+        "note": "先發出戰4局；攻擊10＋攔網1＋發球ace1（攻擊39打／10成功／1失敗、決定率25.64%；接發26次、成功率30.8%；公式 match/detail/37528）"
+      },
+      "島村春世": {
+        "points": 7,
+        "note": "先發出戰4局；攻擊5＋攔網2＋發球ace0（攻擊21打／5成功／0失敗、決定率23.81%；公式 match/detail/37528）"
+      },
+      "北窓絢音": {
+        "points": 14,
+        "note": "先發出戰4局；攻擊12＋攔網1＋發球ace1（攻擊29打／12成功／1失敗、決定率41.38%；接發29次、成功率51.7%；公式 match/detail/37528）"
+      },
+      "荒木彩花": {
+        "points": 10,
+        "note": "先發出戰4局；攻擊5＋攔網4＋發球ace1（攻擊11打／5成功／2失敗、決定率45.45%；公式 match/detail/37528）"
+      },
+      "栄絵里香": {
+        "points": 2,
+        "note": "先發出戰4局；攻擊2＋攔網0＋發球ace0（攻擊2打／2成功／0失敗、決定率100.00%；公式 match/detail/37528）"
+      },
+      "西村弥菜美": {
+        "points": 0,
+        "note": "以自由人出戰4局；攻擊0＋攔網0＋發球ace0（接發12次、成功率66.7%；公式 match/detail/37528）"
+      },
+      "井上未唯奈": {
+        "points": 0,
+        "note": "公式登錄、未出場（公式 match/detail/37528）"
+      }
+    },
+    "note": "SV女子交流戦第8節 GAME1完場；群馬グリーンウイングス 主場 1-3 負 SAGA久光スプリングス（23-25, 25-20, 26-28, 15-25；官方 match/detail/37528）。志摩美古都先發打滿4局 12 分，島村春世 7 分；北窓絢音 14 分，荒木彩花 10 分，栄絵里香 2 分，西村弥菜美以自由人打滿4局 0 分；井上未唯奈登錄未出場。",
     "leagueCountry": "日本",
     "leagueCountryCode": "jp"
   },
@@ -8861,13 +9010,19 @@
   {
     "id": "sv-women-pfu-osaka-2026-12-05",
     "datetime": "2026-12-05T13:05:00+08:00",
-    "status": "upcoming",
+    "status": "final",
     "competition": "SV.LEAGUE WOMEN",
     "home": "PFUブルーキャッツ石川かほく",
     "away": "大阪マーヴェラス",
     "venue": "とり野菜みそ BLUECATS ARENA",
-    "score": null,
-    "setScores": null,
+    "score": "2-3",
+    "setScores": [
+      "25-23",
+      "25-19",
+      "16-25",
+      "20-25",
+      "10-15"
+    ],
     "broadcast": "J SPORTSオンデマンド",
     "japanPlayers": [
       "川添美優",
@@ -8876,8 +9031,25 @@
       "西崎愛菜"
     ],
     "gender": "women",
-    "playerStats": {},
-    "note": "西地区第8節 GAME1；SV公式",
+    "playerStats": {
+      "川添美優": {
+        "points": 2,
+        "note": "先發出戰第4、5局；攻擊2＋攔網0＋發球ace0（攻擊5打／2成功／0失敗、決定率40.00%；接發2次、成功率50.0%；公式 match/detail/37532）"
+      },
+      "松井珠己": {
+        "points": 1,
+        "note": "先發出戰5局；攻擊0＋攔網1＋發球ace0（攻擊4打／0成功／0失敗、決定率0.00%；公式 match/detail/37532）"
+      },
+      "塩出仁美": {
+        "points": 1,
+        "note": "先發出戰5局；攻擊0＋攔網1＋發球ace0（公式 match/detail/37532）"
+      },
+      "西崎愛菜": {
+        "points": 0,
+        "note": "以自由人出戰5局；攻擊0＋攔網0＋發球ace0（接發21次、成功率61.9%；公式 match/detail/37532）"
+      }
+    },
+    "note": "SV女子西地区第8節 GAME1完場；PFUブルーキャッツ石川かほく 主場 2-3 負 大阪マーヴェラス（25-23, 25-19, 16-25, 20-25, 10-15；官方 match/detail/37532）。川添美優先發第4、5局 2 分，松井珠己先發打滿5局 1 分；塩出仁美先發打滿5局 1 分，西崎愛菜以自由人打滿5局 0 分。",
     "leagueCountry": "日本",
     "leagueCountryCode": "jp"
   },
@@ -8907,20 +9079,30 @@
   {
     "id": "sv-women-kurobe-akita-2026-12-05",
     "datetime": "2026-12-05T14:05:00+08:00",
-    "status": "upcoming",
+    "status": "final",
     "competition": "SV.LEAGUE WOMEN",
     "home": "ＫＵＲＯＢＥアクアフェアリーズ富山",
     "away": "アランマーレ秋田庄内",
     "venue": "黒部市総合体育センター",
-    "score": null,
-    "setScores": null,
+    "score": "3-1",
+    "setScores": [
+      "25-21",
+      "21-25",
+      "25-17",
+      "25-22"
+    ],
     "broadcast": "J SPORTSオンデマンド",
     "japanPlayers": [
       "山口真季"
     ],
     "gender": "women",
-    "playerStats": {},
-    "note": "東地区第8節 GAME1；SV公式",
+    "playerStats": {
+      "山口真季": {
+        "points": 10,
+        "note": "先發出戰4局；攻擊6＋攔網4＋發球ace0（攻擊12打／6成功／0失敗、決定率50.00%；公式 match/detail/37530）"
+      }
+    },
+    "note": "SV女子東地区第8節 GAME1完場；ＫＵＲＯＢＥアクアフェアリーズ富山 主場 3-1 勝 アランマーレ秋田庄内（25-21, 21-25, 25-17, 25-22；官方 match/detail/37530）。山口真季先發打滿4局 10 分（攻擊6＋攔網4）。",
     "leagueCountry": "日本",
     "leagueCountryCode": "jp"
   },
@@ -8947,21 +9129,34 @@
   {
     "id": "sv-women-aichi-toray-2026-12-05",
     "datetime": "2026-12-05T14:05:00+08:00",
-    "status": "upcoming",
+    "status": "final",
     "competition": "SV.LEAGUE WOMEN",
     "home": "アリーザ愛知",
     "away": "東レアローズ滋賀",
     "venue": "刈谷市体育館",
-    "score": null,
-    "setScores": null,
+    "score": "3-0",
+    "setScores": [
+      "25-17",
+      "25-20",
+      "25-18"
+    ],
     "broadcast": "J SPORTSオンデマンド",
     "japanPlayers": [
       "鴫原ひなた",
       "花岡千聡"
     ],
     "gender": "women",
-    "playerStats": {},
-    "note": "西地区第8節 GAME1；SV公式",
+    "playerStats": {
+      "鴫原ひなた": {
+        "points": 9,
+        "note": "先發出戰3局；攻擊8＋攔網0＋發球ace1（攻擊22打／8成功／0失敗、決定率36.36%；接發26次、成功率53.8%；公式 match/detail/37534）"
+      },
+      "花岡千聡": {
+        "points": 1,
+        "note": "先發出戰3局；攻擊0＋攔網0＋發球ace1（公式 match/detail/37534）"
+      }
+    },
+    "note": "SV女子西地区第8節 GAME1完場；アリーザ愛知 主場 3-0 勝 東レアローズ滋賀（25-17, 25-20, 25-18；官方 match/detail/37534）。鴫原ひなた先發打滿3局 9 分，花岡千聡先發打滿3局 1 分（發球ace1）。",
     "leagueCountry": "日本",
     "leagueCountryCode": "jp"
   },
@@ -8989,20 +9184,31 @@
   {
     "id": "sv-women-okayama-himeji-2026-12-05",
     "datetime": "2026-12-05T14:05:00+08:00",
-    "status": "upcoming",
+    "status": "final",
     "competition": "SV.LEAGUE WOMEN",
     "home": "岡山シーガルズ",
     "away": "ヴィクトリーナ姫路",
     "venue": "シゲトーアリーナ岡山",
-    "score": null,
-    "setScores": null,
+    "score": "2-3",
+    "setScores": [
+      "25-18",
+      "31-29",
+      "23-25",
+      "15-25",
+      "13-15"
+    ],
     "broadcast": "J SPORTSオンデマンド",
     "japanPlayers": [
       "福留慧美"
     ],
     "gender": "women",
-    "playerStats": {},
-    "note": "西地区第8節 GAME1；SV公式",
+    "playerStats": {
+      "福留慧美": {
+        "points": 0,
+        "note": "以自由人出戰5局；攻擊0＋攔網0＋發球ace0（接發17次、成功率38.2%；公式 match/detail/37536）"
+      }
+    },
+    "note": "SV女子西地区第8節 GAME1完場；岡山シーガルズ 主場 2-3 負 ヴィクトリーナ姫路（25-18, 31-29, 23-25, 15-25, 13-15；官方 match/detail/37536）。福留慧美以自由人打滿5局 0 分。",
     "leagueCountry": "日本",
     "leagueCountryCode": "jp"
   },
