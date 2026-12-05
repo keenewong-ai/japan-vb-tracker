@@ -9088,13 +9088,17 @@
   {
     "id": "plusliga-lublin-chelm-2026-12-04",
     "datetime": "2026-12-05T00:30:00+08:00",
-    "status": "upcoming",
+    "status": "final",
     "competition": "PlusLiga",
     "home": "BOGDANKA LUK Lublin",
     "away": "Podziemia Kredowe ChKS Chełm",
-    "venue": "Hala Globus, Lublin",
-    "score": null,
-    "setScores": null,
+    "venue": "HSW Globus, Lublin",
+    "score": "3-0",
+    "setScores": [
+      "25-17",
+      "25-19",
+      "25-21"
+    ],
     "broadcast": "フジテレビNEXT（日本 12/05 01:25–04:55 生中継／09:55–13:25 再放送）／J:COM STREAM",
     "japanPlayers": [
       "高橋藍",
@@ -9102,8 +9106,21 @@
       "今橋祐希"
     ],
     "gender": "men",
-    "playerStats": {},
-    "note": "PlusLiga 第10節；波蘭 12/04 17:30＝港 12/05 00:30＠HSW Globus vs Chełm（lkpslublin.pl 官方 terminarz 確認開波時間）。日本轉播：フジテレビNEXT 日本時間 12/05 01:25–04:55 生中継、09:55–13:25 再放送（解說福澤達哉、實況波多江良一；J:COM STREAM／DiMORA 節目表）。",
+    "playerStats": {
+      "高橋藍": {
+        "points": 0,
+        "note": "本季聯賽首次未先發，第3局16-17換下 Sawicki 上陣，0分；發球2次失誤1，攻擊1次無得分（Polsat Sport 戰報／mecze24 積分表／スポーツ報知）"
+      },
+      "小川智大": {
+        "points": 0,
+        "note": "先發自由人，0分；接發球14次（正面率57%、到位率36%），防守4次（mecze24 積分表／Polsat Sport 先發名單）"
+      },
+      "今橋祐希": {
+        "points": 0,
+        "note": "先發二傳，0分；18次助攻，發球5次失誤1，防守5次，舉球失誤1；第3局16-15被換下，23-20再上（Polsat Sport 先發名單／mecze24 積分表／スポーツ報知）"
+      }
+    },
+    "note": "PlusLiga 第10節完場；BOGDANKA LUK Lublin 主場 3-0 勝 Podziemia Kredowe ChKS Chełm（25-17, 25-19, 25-21；77分鐘＠HSW Globus）。盧布林開幕10連勝。高橋藍本季聯賽首次未先發，第3局16-17替補上陣，0分。小川智大先發自由人。今橋祐希先發二傳，0分；第3局16-15被換下，23-20再上。MVP Mousse Gueye 15分。來源：Polsat Sport 戰報 2026-12-04／mecze24 積分表／スポーツ報知 2026-12-05。",
     "leagueCountry": "波蘭",
     "leagueCountryCode": "pl"
   },
