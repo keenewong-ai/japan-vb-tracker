@@ -7992,20 +7992,29 @@
   {
     "id": "efeler-ziraat-halkbank-2026-12-12",
     "datetime": "2026-12-05T23:30:00+08:00",
-    "status": "upcoming",
+    "status": "final",
     "competition": "Efeler Ligi (Men)",
     "home": "Ziraat Bankkart",
     "away": "Halkbank",
     "venue": "TVF Ziraat Bankkart Voleybol Salonu, Ankara",
-    "score": null,
-    "setScores": null,
+    "score": "3-0",
+    "setScores": [
+      "31-29",
+      "27-25",
+      "25-18"
+    ],
     "broadcast": "TRT Spor Yıldız",
     "japanPlayers": [
       "石川祐希"
     ],
     "gender": "men",
-    "playerStats": {},
-    "note": "Efeler 第9節；土耳其 12/05 18:30＝港 23:30 主場對 Halkbank＠TVF Ziraat Bankkart Voleybol Salonu（TVF 官方賽程 PDF：Vodafone Sultanlar Ligi 12.–14. Hafta ／ SMS Grup Efeler Ligi 09.–13. Hafta；轉播 TRT Spor Yıldız）。早前按 ziraatbankasisporkulubu.com 官方 fikstur 記為 12/12 18:30，同最新官方 PDF／VBLineup 不一致，改跟 TVF PDF。",
+    "playerStats": {
+      "石川祐希": {
+        "points": 0,
+        "note": "第2局替補上陣；0 分（攻擊0、攔網0、發球ace0；發球2次／失誤1；Efeler VolleyStation 官方場次頁）"
+      }
+    },
+    "note": "Efeler 第9節完場；Ziraat Bankkart 主場 3-0 勝 Halkbank（31-29, 27-25, 25-18；93分鐘、6,500人＠TVF Ziraat Bankkart Voleybol Salonu）。石川祐希第2局替補上陣 0 分（發球 2 次／失誤 1）。Ziraat 開幕第10勝（有多賽一場）；Halkbank 本季聯賽首敗。全場最高分 Nimir Abdelaziz 23 分。來源：Efeler VolleyStation 官方場次頁／TRT Spor（AA）2026-12-05。",
     "leagueCountry": "土耳其",
     "leagueCountryCode": "tr"
   },
@@ -8547,16 +8556,27 @@
     "note": "法甲女第10節完場；Chamalières 主場 2-3 負 Levallois Paris Saint-Cloud（20-25, 20-25, 25-19, 26-24, 8-15；觀眾 418＠Maison des Sports de Clermont-Ferrand）。宮部愛芽世今場未見公式登錄（LNV Data Project 公式記録名單無其名），個人數據不記入。來源：LNV Data Project 公式記録 2026-11-28。"
   },
   {
-    "status": "upcoming",
+    "status": "final",
     "competition": "Ligue A (Women)",
-    "score": null,
-    "setScores": null,
+    "score": "2-3",
+    "setScores": [
+      "25-23",
+      "24-26",
+      "25-18",
+      "23-25",
+      "13-15"
+    ],
     "broadcast": null,
     "japanPlayers": [
       "宮部愛芽世"
     ],
     "gender": "women",
-    "playerStats": {},
+    "playerStats": {
+      "宮部愛芽世": {
+        "points": 0,
+        "note": "列名單未出場（LNV Data Project 公式記録：五局均無上場位置）"
+      }
+    },
     "leagueCountry": "法國",
     "leagueCountryCode": "fr",
     "id": "ligue-a-levallois-lecannet-2026-12-05",
@@ -8564,7 +8584,7 @@
     "home": "Levallois Paris Saint-Cloud",
     "away": "Volero Le Cannet",
     "venue": "Palais des Sports Marcel Cerdan, Levallois-Perret",
-    "note": "法甲女第11節；法 12/5 19:00 CET＝港 12/6 02:00 主場 vs Le Cannet（SpikeLive／BetExplorer）"
+    "note": "法甲女第11節完場；Levallois Paris Saint-Cloud 主場 2-3 負 Volero Le Cannet（25-23, 24-26, 25-18, 23-25, 13-15；觀眾 427＠Palais des Sports Marcel Cerdan）。宮部愛芽世列名單未出場。來源：LNV Data Project 公式記録／VolleyTracker 2026-12-05。"
   },
   {
     "id": "sv-men-tokyo-voreas-2026-12-05",
