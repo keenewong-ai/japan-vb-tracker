@@ -9621,12 +9621,12 @@
   },
   {
     "id": "plusliga-lublin-warszawa-2026-12-19",
-    "datetime": "2026-12-19T00:00:00+08:00",
+    "datetime": "2026-12-19T22:00:00+08:00",
     "status": "upcoming",
     "competition": "PlusLiga",
     "home": "BOGDANKA LUK Lublin",
     "away": "PGE Projekt Warszawa",
-    "venue": "Hala Globus, Lublin",
+    "venue": "HSW Globus, Lublin",
     "score": null,
     "setScores": null,
     "broadcast": null,
@@ -9636,27 +9636,27 @@
     ],
     "gender": "men",
     "playerStats": {},
-    "note": "PlusLiga 第12節；波蘭 12/19＠HSW Globus（TAURON Liga 官方賽程 PDF 2026-11-13 確認日期；開波時間待官方補）",
+    "note": "PlusLiga 第12節；波蘭 12/19 15:00＝港 22:00＠HSW Globus（Kazimierza Wielkiego 8）vs PGE Projekt Warszawa（TAURON Liga 官方賽程 PDF Warszawa, 2026-12-06 確認開波時間 15.00）。",
     "leagueCountry": "波蘭",
     "leagueCountryCode": "pl"
   },
   {
     "id": "plusliga-chelm-suwalki-2026-12-22",
-    "datetime": "2026-12-22T00:00:00+08:00",
+    "datetime": "2026-12-23T03:30:00+08:00",
     "status": "upcoming",
     "competition": "PlusLiga",
     "home": "Podziemia Kredowe ChKS Chełm",
     "away": "Ślepsk Malow Suwałki",
-    "venue": "HS MOSiR Chełm",
+    "venue": "Miejska Hala Sportowa, Chełm",
     "score": null,
     "setScores": null,
-    "broadcast": null,
+    "broadcast": "Polsat Sport 1",
     "japanPlayers": [
       "今橋祐希"
     ],
     "gender": "men",
     "playerStats": {},
-    "note": "PlusLiga 第12節；波蘭 12/22（TAURON Liga 官方賽程 PDF 2026-11-13 確認日期；開波時間待官方補）",
+    "note": "PlusLiga 第13節；波蘭 12/22 20:30＝港 12/23 03:30＠Miejska Hala Sportowa Chełm（Graniczna 2A）vs Ślepsk Malow Suwałki（TAURON Liga 官方賽程 PDF Warszawa, 2026-12-06 確認開波時間 20.30；Ślepsk Malow Suwałki 官網 2026-12-05 亦列 20:30）。轉播 Polsat Sport 1（Suwałki 官網）。",
     "leagueCountry": "波蘭",
     "leagueCountryCode": "pl"
   },
@@ -12051,6 +12051,27 @@
     "leagueCountryCode": "it"
   },
   {
+    "id": "cev-cl-lublin-mladost-2026-12-09",
+    "datetime": "2026-12-10T01:00:00+08:00",
+    "status": "upcoming",
+    "competition": "CEV Champions League (Men)",
+    "home": "BOGDANKA LUK Lublin",
+    "away": "HAOK Mladost Zagreb",
+    "venue": "Hala Globus Tomasz Wójtowicz, Lublin",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "高橋藍",
+      "小川智大"
+    ],
+    "gender": "men",
+    "playerStats": {},
+    "note": "CEV CL 男小組賽 CLVM 69（Pool E）；波蘭 12/09 18:00 CET＝港 12/10 01:00 主場對 HAOK Mladost Zagreb＠Hala Globus Tomasz Wójtowicz（CEV 官方 Competition View 當地時間、場地同球證名單；Lublin 官網售票稿／terminarz 同列 12/9 18:00）。",
+    "leagueCountry": "波蘭",
+    "leagueCountryCode": "pl"
+  },
+  {
     "id": "serie-a1-busto-cuneo-2026-12-09",
     "datetime": "2026-12-10T03:30:00+08:00",
     "status": "upcoming",
@@ -12557,6 +12578,27 @@
     "note": "意甲迴合第3節；義 12/26 18:00 CET＝港 12/27 01:00 客場 Novara＠Unipol Forum, Assago（legavolleyfemminile.it 官方日曆）"
   },
   {
+    "id": "cev-cl-tours-lublin-2027-01-05",
+    "datetime": "2027-01-06T03:00:00+08:00",
+    "status": "upcoming",
+    "competition": "CEV Champions League (Men)",
+    "home": "Tours VB",
+    "away": "BOGDANKA LUK Lublin",
+    "venue": "Salle Robert Grenon, Tours",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "高橋藍",
+      "小川智大"
+    ],
+    "gender": "men",
+    "playerStats": {},
+    "note": "CEV CL 男小組賽 CLVM 71（Pool E）；法國 1/05 20:00 CET＝港 1/06 03:00 客場對 Tours VB＠Salle Robert Grenon, Tours（CEV 官方 Competition View 當地時間、場地同球證名單）。",
+    "leagueCountry": "歐洲",
+    "leagueCountryCode": "eu"
+  },
+  {
     "status": "upcoming",
     "competition": "Serie A1 (Women)",
     "score": null,
@@ -12597,6 +12639,27 @@
     "note": "意甲迴合第6節；義 1/17 17:00 CET＝港 1/18 00:00 客場 Consolini＠Palasport Di Cervia, Cervia（legavolleyfemminile.it 官方日曆）"
   },
   {
+    "id": "cev-cl-verona-lublin-2027-01-20",
+    "datetime": "2027-01-21T02:00:00+08:00",
+    "status": "upcoming",
+    "competition": "CEV Champions League (Men)",
+    "home": "Rana Verona",
+    "away": "BOGDANKA LUK Lublin",
+    "venue": "Pala MAGIS, Verona",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "高橋藍",
+      "小川智大"
+    ],
+    "gender": "men",
+    "playerStats": {},
+    "note": "CEV CL 男小組賽 CLVM 73（Pool E）；義 1/20 19:00 CET＝港 1/21 02:00 客場對 Rana Verona＠Pala MAGIS, Verona（CEV 官方 Competition View 當地時間、場地同球證名單）。",
+    "leagueCountry": "歐洲",
+    "leagueCountryCode": "eu"
+  },
+  {
     "status": "upcoming",
     "competition": "Serie A1 (Women)",
     "score": null,
@@ -12615,6 +12678,27 @@
     "away": "Savino Del Bene Scandicci",
     "venue": "Allianz Cloud, Milano",
     "note": "意甲迴合第7節；義 1/23 20:30 CET＝港 1/24 03:30 主場對 Scandicci＠Allianz Cloud（legavolleyfemminile.it 官方日曆）"
+  },
+  {
+    "id": "cev-cl-lublin-tours-2027-01-27",
+    "datetime": "2027-01-28T03:30:00+08:00",
+    "status": "upcoming",
+    "competition": "CEV Champions League (Men)",
+    "home": "BOGDANKA LUK Lublin",
+    "away": "Tours VB",
+    "venue": "Hala Globus Tomasz Wójtowicz, Lublin",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "高橋藍",
+      "小川智大"
+    ],
+    "gender": "men",
+    "playerStats": {},
+    "note": "CEV CL 男小組賽 CLVM 75（Pool E）；波蘭 1/27 20:30 CET＝港 1/28 03:30 主場對 Tours VB＠Hala Globus Tomasz Wójtowicz（CEV 官方 Competition View 當地時間、場地同球證名單）。",
+    "leagueCountry": "波蘭",
+    "leagueCountryCode": "pl"
   },
   {
     "status": "upcoming",
@@ -12655,6 +12739,48 @@
     "away": "Granda Volley Cuneo",
     "venue": "Allianz Cloud, Milano",
     "note": "意甲迴合第9節；義 2/07 16:00 CET＝港 23:00 主場對 Cuneo＠Allianz Cloud（legavolleyfemminile.it 官方日曆）"
+  },
+  {
+    "id": "cev-cl-mladost-lublin-2027-02-10",
+    "datetime": "2027-02-11T02:00:00+08:00",
+    "status": "upcoming",
+    "competition": "CEV Champions League (Men)",
+    "home": "HAOK Mladost Zagreb",
+    "away": "BOGDANKA LUK Lublin",
+    "venue": "Dom Odbojke Bojan Stranić, Zagreb",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "高橋藍",
+      "小川智大"
+    ],
+    "gender": "men",
+    "playerStats": {},
+    "note": "CEV CL 男小組賽 CLVM 77（Pool E）；克羅地亞 2/10 19:00 CET＝港 2/11 02:00 客場對 HAOK Mladost Zagreb＠Dom Odbojke Bojan Stranić, Zagreb（CEV 官方 Competition View 當地時間、場地同球證名單）。",
+    "leagueCountry": "歐洲",
+    "leagueCountryCode": "eu"
+  },
+  {
+    "id": "cev-cl-lublin-verona-2027-02-17",
+    "datetime": "2027-02-18T01:00:00+08:00",
+    "status": "upcoming",
+    "competition": "CEV Champions League (Men)",
+    "home": "BOGDANKA LUK Lublin",
+    "away": "Rana Verona",
+    "venue": "Hala Globus Tomasz Wójtowicz, Lublin",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "高橋藍",
+      "小川智大"
+    ],
+    "gender": "men",
+    "playerStats": {},
+    "note": "CEV CL 男小組賽 CLVM 79（Pool E）；波蘭 2/17 18:00 CET＝港 2/18 01:00 主場對 Rana Verona＠Hala Globus Tomasz Wójtowicz（CEV 官方 Competition View 當地時間、場地同球證名單）。",
+    "leagueCountry": "波蘭",
+    "leagueCountryCode": "pl"
   },
   {
     "status": "upcoming",
