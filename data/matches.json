@@ -12861,5 +12861,1131 @@
     "away": "Megabox Ond. Savio Vallefoglia",
     "venue": "Allianz Cloud, Milano",
     "note": "意甲迴合第13節；義 3/14 17:00 CET＝港 3/15 00:00 主場對 Vallefoglia＠Allianz Cloud（legavolleyfemminile.it 官方日曆）"
+  },
+  {
+    "id": "lovb-minnesota-saltlake-2026-12-30",
+    "datetime": "2026-12-31T07:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Minnesota",
+    "away": "LOVB Salt Lake",
+    "venue": "Maturi Pavilion, Minneapolis",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "宮部藍梨",
+      "小島満菜美"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 12/30 17:00 CT＝港 12/31 07:00 主場對 Salt Lake＠Maturi Pavilion（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-houston-miami-2027-01-03",
+    "datetime": "2027-01-04T07:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Houston",
+    "away": "LOVB Miami",
+    "venue": "Berry Center, Houston, TX",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "岩澤実育"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 1/3 17:00 CT＝港 1/4 07:00 客場對 Houston＠Berry Center（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-saltlake-sanfrancisco-2027-01-07",
+    "datetime": "2027-01-08T10:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Salt Lake",
+    "away": "LOVB San Francisco",
+    "venue": "SLCC Bruin Arena, Salt Lake City",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "小島満菜美"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 1/7 19:00 MT＝港 1/8 10:00 主場對 San Francisco＠SLCC Bruin Arena（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-atlanta-minnesota-2027-01-08",
+    "datetime": "2027-01-09T08:30:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Atlanta",
+    "away": "LOVB Minnesota",
+    "venue": "Gateway Center Arena, Atlanta, GA",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "宮部藍梨"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 1/8 19:30 ET＝港 1/9 08:30 客場對 Atlanta＠Gateway Center Arena（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-saltlake-houston-2027-01-09",
+    "datetime": "2027-01-10T10:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Salt Lake",
+    "away": "LOVB Houston",
+    "venue": "SLCC Bruin Arena, Salt Lake City",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "小島満菜美"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 1/9 19:00 MT＝港 1/10 10:00 主場對 Houston＠SLCC Bruin Arena（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-austin-minnesota-2027-01-10",
+    "datetime": "2027-01-11T07:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Austin",
+    "away": "LOVB Minnesota",
+    "venue": "H-E-B Center at Cedar Park, Austin, TX",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "宮部藍梨"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 1/10 17:00 CT＝港 1/11 07:00 客場對 Austin＠H-E-B Center at Cedar Park（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-miami-nebraska-2027-01-12",
+    "datetime": "2027-01-13T08:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Miami",
+    "away": "LOVB Nebraska",
+    "venue": "Watsco Center, Coral Gables",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "岩澤実育"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 1/12 19:00 ET＝港 1/13 08:00 主場對 Nebraska＠Watsco Center（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-minnesota-houston-2027-01-13",
+    "datetime": "2027-01-14T09:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Minnesota",
+    "away": "LOVB Houston",
+    "venue": "Maturi Pavilion, Minneapolis",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "宮部藍梨"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 1/13 19:00 CT＝港 1/14 09:00 主場對 Houston＠Maturi Pavilion（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-madison-miami-2027-01-14",
+    "datetime": "2027-01-15T09:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Madison",
+    "away": "LOVB Miami",
+    "venue": "Alliant Energy Center, Madison, WI",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "岩澤実育"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 1/14 19:00 CT＝港 1/15 09:00 客場對 Madison＠Alliant Energy Center（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-houston-saltlake-2027-01-17",
+    "datetime": "2027-01-18T07:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Houston",
+    "away": "LOVB Salt Lake",
+    "venue": "Berry Center, Houston, TX",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "小島満菜美"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 1/17 17:00 CT＝港 1/18 07:00 客場對 Houston＠Berry Center（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-minnesota-miami-2027-01-22",
+    "datetime": "2027-01-23T09:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Minnesota",
+    "away": "LOVB Miami",
+    "venue": null,
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "宮部藍梨",
+      "岩澤実育"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 1/22 19:00 CT＝港 1/23 09:00 主場對 Miami（LOVB 官方球隊賽程頁；場地 TBA）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-saltlake-losangeles-2027-01-23",
+    "datetime": "2027-01-24T06:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Salt Lake",
+    "away": "LOVB Los Angeles",
+    "venue": "SLCC Bruin Arena, Salt Lake City",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "小島満菜美"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 1/23 15:00 MT＝港 1/24 06:00 主場對 Los Angeles＠SLCC Bruin Arena（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-miami-minnesota-2027-01-24",
+    "datetime": "2027-01-25T06:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Miami",
+    "away": "LOVB Minnesota",
+    "venue": "Watsco Center, Coral Gables",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "岩澤実育",
+      "宮部藍梨"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 1/24 17:00 ET＝港 1/25 06:00 主場對 Minnesota＠Watsco Center（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-nebraska-saltlake-2027-01-27",
+    "datetime": "2027-01-28T09:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Nebraska",
+    "away": "LOVB Salt Lake",
+    "venue": "Baxter Arena, Omaha, NE",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "小島満菜美"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 1/27 19:00 CT＝港 1/28 09:00 客場對 Nebraska＠Baxter Arena（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-saltlake-miami-2027-01-30",
+    "datetime": "2027-01-31T06:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Salt Lake",
+    "away": "LOVB Miami",
+    "venue": "SLCC Bruin Arena, Salt Lake City",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "小島満菜美",
+      "岩澤実育"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 1/30 15:00 MT＝港 1/31 06:00 主場對 Miami＠SLCC Bruin Arena（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-losangeles-minnesota-2027-01-30",
+    "datetime": "2027-01-31T11:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Los Angeles",
+    "away": "LOVB Minnesota",
+    "venue": "Intuit Dome, Inglewood, CA",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "宮部藍梨"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 1/30 19:00 PT＝港 1/31 11:00 客場對 Los Angeles＠Intuit Dome（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-miami-losangeles-2027-02-02",
+    "datetime": "2027-02-03T08:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Miami",
+    "away": "LOVB Los Angeles",
+    "venue": "Watsco Center, Coral Gables",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "岩澤実育"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 2/2 19:00 ET＝港 2/3 08:00 主場對 Los Angeles＠Watsco Center（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-houston-minnesota-2027-02-04",
+    "datetime": "2027-02-05T09:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Houston",
+    "away": "LOVB Minnesota",
+    "venue": "Berry Center, Houston, TX",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "宮部藍梨"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 2/4 19:00 CT＝港 2/5 09:00 客場對 Houston＠Berry Center（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-sanfrancisco-saltlake-2027-02-04",
+    "datetime": "2027-02-05T11:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB San Francisco",
+    "away": "LOVB Salt Lake",
+    "venue": "Bill Graham Civic Auditorium, San Francisco, CA",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "小島満菜美"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 2/4 19:00 PT＝港 2/5 11:00 客場對 San Francisco＠Bill Graham Civic Auditorium（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-minnesota-nebraska-2027-02-06",
+    "datetime": "2027-02-07T09:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Minnesota",
+    "away": "LOVB Nebraska",
+    "venue": "Maturi Pavilion, Minneapolis",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "宮部藍梨"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 2/6 19:00 CT＝港 2/7 09:00 主場對 Nebraska＠Maturi Pavilion（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-sanfrancisco-miami-2027-02-09",
+    "datetime": "2027-02-10T11:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB San Francisco",
+    "away": "LOVB Miami",
+    "venue": "Bill Graham Civic Auditorium, San Francisco, CA",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "岩澤実育"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 2/9 19:00 PT＝港 2/10 11:00 客場對 San Francisco＠Bill Graham Civic Auditorium（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-minnesota-madison-2027-02-10",
+    "datetime": "2027-02-11T08:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Minnesota",
+    "away": "LOVB Madison",
+    "venue": "Maturi Pavilion, Minneapolis",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "宮部藍梨"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 2/10 18:00 CT＝港 2/11 08:00 主場對 Madison＠Maturi Pavilion（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-saltlake-houston-2027-02-10",
+    "datetime": "2027-02-11T10:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Salt Lake",
+    "away": "LOVB Houston",
+    "venue": "SLCC Bruin Arena, Salt Lake City",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "小島満菜美"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 2/10 19:00 MT＝港 2/11 10:00 主場對 Houston＠SLCC Bruin Arena（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-miami-nebraska-2027-02-16",
+    "datetime": "2027-02-17T08:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Miami",
+    "away": "LOVB Nebraska",
+    "venue": "Watsco Center, Coral Gables",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "岩澤実育"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 2/16 19:00 ET＝港 2/17 08:00 主場對 Nebraska＠Watsco Center（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-madison-saltlake-2027-02-18",
+    "datetime": "2027-02-19T09:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Madison",
+    "away": "LOVB Salt Lake",
+    "venue": "Alliant Energy Center, Madison, WI",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "小島満菜美"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 2/18 19:00 CT＝港 2/19 09:00 客場對 Madison＠Alliant Energy Center（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-saltlake-minnesota-2027-02-20",
+    "datetime": "2027-02-21T10:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Salt Lake",
+    "away": "LOVB Minnesota",
+    "venue": "SLCC Bruin Arena, Salt Lake City",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "小島満菜美",
+      "宮部藍梨"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 2/20 19:00 MT＝港 2/21 10:00 主場對 Minnesota＠SLCC Bruin Arena（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-atlanta-miami-2027-02-21",
+    "datetime": "2027-02-22T06:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Atlanta",
+    "away": "LOVB Miami",
+    "venue": "Gateway Center Arena, Atlanta, GA",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "岩澤実育"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 2/21 17:00 ET＝港 2/22 06:00 客場對 Atlanta＠Gateway Center Arena（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-miami-madison-2027-02-23",
+    "datetime": "2027-02-24T08:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Miami",
+    "away": "LOVB Madison",
+    "venue": "Watsco Center, Coral Gables",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "岩澤実育"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 2/23 19:00 ET＝港 2/24 08:00 主場對 Madison＠Watsco Center（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-minnesota-austin-2027-02-24",
+    "datetime": "2027-02-25T09:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Minnesota",
+    "away": "LOVB Austin",
+    "venue": "Maturi Pavilion, Minneapolis",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "宮部藍梨"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 2/24 19:00 CT＝港 2/25 09:00 主場對 Austin＠Maturi Pavilion（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-atlanta-saltlake-2027-02-25",
+    "datetime": "2027-02-26T08:30:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Atlanta",
+    "away": "LOVB Salt Lake",
+    "venue": "Gateway Center Arena, Atlanta, GA",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "小島満菜美"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 2/25 19:30 ET＝港 2/26 08:30 客場對 Atlanta＠Gateway Center Arena（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-minnesota-atlanta-2027-02-27",
+    "datetime": "2027-02-28T09:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Minnesota",
+    "away": "LOVB Atlanta",
+    "venue": "Maturi Pavilion, Minneapolis",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "宮部藍梨"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 2/27 19:00 CT＝港 2/28 09:00 主場對 Atlanta＠Maturi Pavilion（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-miami-houston-2027-03-03",
+    "datetime": "2027-03-04T09:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Miami",
+    "away": "LOVB Houston",
+    "venue": "Watsco Center, Coral Gables",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "岩澤実育"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 3/3 20:00 ET＝港 3/4 09:00 主場對 Houston＠Watsco Center（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-saltlake-losangeles-2027-03-03",
+    "datetime": "2027-03-04T10:30:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Salt Lake",
+    "away": "LOVB Los Angeles",
+    "venue": "SLCC Bruin Arena, Salt Lake City",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "小島満菜美"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 3/3 19:30 MT＝港 3/4 10:30 主場對 Los Angeles＠SLCC Bruin Arena（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-sanfrancisco-minnesota-2027-03-05",
+    "datetime": "2027-03-06T11:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB San Francisco",
+    "away": "LOVB Minnesota",
+    "venue": "Bill Graham Civic Auditorium, San Francisco, CA",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "宮部藍梨"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 3/5 19:00 PT＝港 3/6 11:00 客場對 San Francisco＠Bill Graham Civic Auditorium（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-miami-saltlake-2027-03-06",
+    "datetime": "2027-03-07T08:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Miami",
+    "away": "LOVB Salt Lake",
+    "venue": "Watsco Center, Coral Gables",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "岩澤実育",
+      "小島満菜美"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 3/6 19:00 ET＝港 3/7 08:00 主場對 Salt Lake＠Watsco Center（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-minnesota-losangeles-2027-03-10",
+    "datetime": "2027-03-11T09:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Minnesota",
+    "away": "LOVB Los Angeles",
+    "venue": "Maturi Pavilion, Minneapolis",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "宮部藍梨"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 3/10 19:00 CT＝港 3/11 09:00 主場對 Los Angeles＠Maturi Pavilion（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-sanfrancisco-saltlake-2027-03-10",
+    "datetime": "2027-03-11T11:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB San Francisco",
+    "away": "LOVB Salt Lake",
+    "venue": "Bill Graham Civic Auditorium, San Francisco, CA",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "小島満菜美"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 3/10 19:00 PT＝港 3/11 11:00 客場對 San Francisco＠Bill Graham Civic Auditorium（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-miami-atlanta-2027-03-13",
+    "datetime": "2027-03-14T04:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Miami",
+    "away": "LOVB Atlanta",
+    "venue": "Watsco Center, Coral Gables",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "岩澤実育"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 3/13 15:00 ET＝港 3/14 04:00 主場對 Atlanta＠Watsco Center（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-nebraska-minnesota-2027-03-13",
+    "datetime": "2027-03-14T09:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Nebraska",
+    "away": "LOVB Minnesota",
+    "venue": "BigIron Events Center, Grand Island, NE",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "宮部藍梨"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 3/13 19:00 CT＝港 3/14 09:00 客場對 Nebraska＠BigIron Events Center（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-saltlake-atlanta-2027-03-18",
+    "datetime": "2027-03-19T09:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Salt Lake",
+    "away": "LOVB Atlanta",
+    "venue": "SLCC Bruin Arena, Salt Lake City",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "小島満菜美"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 3/18 19:00 MT＝港 3/19 09:00 主場對 Atlanta＠SLCC Bruin Arena（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-losangeles-miami-2027-03-19",
+    "datetime": "2027-03-20T10:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Los Angeles",
+    "away": "LOVB Miami",
+    "venue": "Intuit Dome, Inglewood, CA",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "岩澤実育"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 3/19 19:00 PT＝港 3/20 10:00 客場對 Los Angeles＠Intuit Dome（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-atlanta-minnesota-2027-03-20",
+    "datetime": "2027-03-21T07:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Atlanta",
+    "away": "LOVB Minnesota",
+    "venue": "Gateway Center Arena, Atlanta, GA",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "宮部藍梨"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 3/20 19:00 ET＝港 3/21 07:00 客場對 Atlanta＠Gateway Center Arena（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-saltlake-madison-2027-03-20",
+    "datetime": "2027-03-21T09:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Salt Lake",
+    "away": "LOVB Madison",
+    "venue": "SLCC Bruin Arena, Salt Lake City",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "小島満菜美"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 3/20 19:00 MT＝港 3/21 09:00 主場對 Madison＠SLCC Bruin Arena（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-austin-miami-2027-03-21",
+    "datetime": "2027-03-22T06:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Austin",
+    "away": "LOVB Miami",
+    "venue": "H-E-B Center at Cedar Park, Austin, TX",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "岩澤実育"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 3/21 17:00 CT＝港 3/22 06:00 客場對 Austin＠H-E-B Center at Cedar Park（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-austin-saltlake-2027-03-24",
+    "datetime": "2027-03-25T08:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Austin",
+    "away": "LOVB Salt Lake",
+    "venue": "H-E-B Center at Cedar Park, Austin, TX",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "小島満菜美"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 3/24 19:00 CT＝港 3/25 08:00 客場對 Austin＠H-E-B Center at Cedar Park（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-nebraska-miami-2027-03-27",
+    "datetime": "2027-03-28T08:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Nebraska",
+    "away": "LOVB Miami",
+    "venue": "Devaney Center, Lincoln, NE",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "岩澤実育"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 3/27 19:00 CT＝港 3/28 08:00 客場對 Nebraska＠Devaney Center（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-madison-minnesota-2027-03-28",
+    "datetime": "2027-03-29T04:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Madison",
+    "away": "LOVB Minnesota",
+    "venue": "Alliant Energy Center, Madison, WI",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "宮部藍梨"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 3/28 15:00 CT＝港 3/29 04:00 客場對 Madison＠Alliant Energy Center（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-nebraska-minnesota-2027-03-31",
+    "datetime": "2027-04-01T08:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Nebraska",
+    "away": "LOVB Minnesota",
+    "venue": "Baxter Arena, Omaha, NE",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "宮部藍梨"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 3/31 19:00 CT＝港 4/1 08:00 客場對 Nebraska＠Baxter Arena（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-losangeles-saltlake-2027-03-31",
+    "datetime": "2027-04-01T10:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Los Angeles",
+    "away": "LOVB Salt Lake",
+    "venue": "Intuit Dome, Inglewood, CA",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "小島満菜美"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 3/31 19:00 PT＝港 4/1 10:00 客場對 Los Angeles＠Intuit Dome（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-miami-sanfrancisco-2027-04-01",
+    "datetime": "2027-04-02T07:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Miami",
+    "away": "LOVB San Francisco",
+    "venue": "Watsco Center, Coral Gables",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "岩澤実育"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 4/1 19:00 ET＝港 4/2 07:00 主場對 San Francisco＠Watsco Center（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-saltlake-nebraska-2027-04-03",
+    "datetime": "2027-04-04T09:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Salt Lake",
+    "away": "LOVB Nebraska",
+    "venue": "SLCC Bruin Arena, Salt Lake City",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "小島満菜美"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 4/3 19:00 MT＝港 4/4 09:00 主場對 Nebraska＠SLCC Bruin Arena（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-miami-atlanta-2027-04-04",
+    "datetime": "2027-04-05T05:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Miami",
+    "away": "LOVB Atlanta",
+    "venue": "Watsco Center, Coral Gables",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "岩澤実育"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 4/4 17:00 ET＝港 4/5 05:00 主場對 Atlanta＠Watsco Center（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-minnesota-madison-2027-04-08",
+    "datetime": "2027-04-09T08:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Minnesota",
+    "away": "LOVB Madison",
+    "venue": "Maturi Pavilion, Minneapolis",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "宮部藍梨"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 4/8 19:00 CT＝港 4/9 08:00 主場對 Madison＠Maturi Pavilion（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-austin-saltlake-2027-04-10",
+    "datetime": "2027-04-11T06:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Austin",
+    "away": "LOVB Salt Lake",
+    "venue": "H-E-B Center at Cedar Park, Austin, TX",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "小島満菜美"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 4/10 17:00 CT＝港 4/11 06:00 客場對 Austin＠H-E-B Center at Cedar Park（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-madison-miami-2027-04-10",
+    "datetime": "2027-04-11T08:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Madison",
+    "away": "LOVB Miami",
+    "venue": "Alliant Energy Center, Madison, WI",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "岩澤実育"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 4/10 19:00 CT＝港 4/11 08:00 客場對 Madison＠Alliant Energy Center（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
+  },
+  {
+    "id": "lovb-minnesota-sanfrancisco-2027-04-11",
+    "datetime": "2027-04-12T06:00:00+08:00",
+    "status": "upcoming",
+    "competition": "LOVB",
+    "home": "LOVB Minnesota",
+    "away": "LOVB San Francisco",
+    "venue": "Maturi Pavilion, Minneapolis",
+    "score": null,
+    "setScores": null,
+    "broadcast": null,
+    "japanPlayers": [
+      "宮部藍梨"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "LOVB 2026-27 例行賽；當地 4/11 17:00 CT＝港 4/12 06:00 主場對 San Francisco＠Maturi Pavilion（LOVB 官方球隊賽程頁 lovb.com）",
+    "leagueCountry": "美國",
+    "leagueCountryCode": "us"
   }
 ]
