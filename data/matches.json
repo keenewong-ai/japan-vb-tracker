@@ -8150,16 +8150,25 @@
     "note": "SuperLega 第8節完場；Allianz Milano 主場 1-3 負 Sir Susa Scai Perugia（23-25, 25-19, 22-25, 19-25；1小時57分＠Allianz Cloud；觀眾 2,681）。大塚達宣先發打滿4局 21 分（今季意甲個人最佳）。MVP Kamil Semeniuk 18 分。來源：legavolley.it 官方戰報／tabellino 2026-12-02。"
   },
   {
-    "status": "upcoming",
+    "status": "final",
     "competition": "SuperLega",
-    "score": null,
-    "setScores": null,
+    "score": "1-3",
+    "setScores": [
+      "23-25",
+      "25-22",
+      "18-25",
+      "19-25"
+    ],
     "broadcast": "DAZN／VBTV",
     "japanPlayers": [
       "大塚達宣"
     ],
     "gender": "men",
-    "playerStats": {},
+    "playerStats": {
+      "大塚達宣": {
+        "note": "先發外側（legavolley 戰報：Porro-Dermaux 對角，Otsuka 同 Sani 側攻）。個人得分來源矛盾：legavolley.it 官方 tabellino 列 12 分，同站球會戰報名單列 11 分，故不寫 points。"
+      }
+    },
     "leagueCountry": "意大利",
     "leagueCountryCode": "it",
     "id": "superlega-pordenone-milano-2026-12-06",
@@ -8167,7 +8176,7 @@
     "home": "Tinet Prata di Pordenone",
     "away": "Allianz Milano",
     "venue": "Palasport Crisafulli, Pordenone",
-    "note": "SuperLega 第9節；義 12/8 18:00 CET＝港 12/9 01:00 客場 Pordenone＠Palasport Crisafulli（powervolleymilano.it 官方曆／Lega Pallavolo 官方 schedule-tv 確認日期由 12/6 改為 12/8；轉播 DAZN／VBTV）。"
+    "note": "SuperLega 第9節完場；Tinet Prata di Pordenone 主場 1-3 負 Allianz Milano（23-25, 25-22, 18-25, 19-25；1小時57分＠Palasport Crisafulli；觀眾 2,176）。大塚達宣先發外側。MVP Robertlandy Simon。米蘭結束五連敗，升至第7。來源：legavolley.it 官方賽果／tabellino 2026-12-08／Allianz Milano 戰報。"
   },
   {
     "status": "upcoming",
@@ -10347,13 +10356,17 @@
   {
     "id": "fivb-cwc-nec-eczacibasi-2026-12-08",
     "datetime": "2026-12-08T21:00:00+08:00",
-    "status": "upcoming",
+    "status": "final",
     "competition": "FIVB Women's Club World Championship",
     "home": "NEC レッドロケッツ川崎",
     "away": "Eczacıbaşı Peron İstanbul",
     "venue": "Wlamir Marques Multi-Sports Gymnasium, São Paulo",
-    "score": null,
-    "setScores": null,
+    "score": "0-3",
+    "setScores": [
+      "7-25",
+      "17-25",
+      "16-25"
+    ],
     "broadcast": "VBTV（FIVB 官方）",
     "japanPlayers": [
       "中川つかさ",
@@ -10363,8 +10376,23 @@
       "石川真佑"
     ],
     "gender": "women",
-    "playerStats": {},
-    "note": "FIVB 女子俱樂部世錦賽小組A；巴西 12/8 10:00（UTC-3）＝港 21:00＠Wlamir Marques，聖保羅，NEC vs Eczacıbaşı（NEC 官方賽程稿 2026-09-08／TVF 官方公告 2026-09-11 TSİ 16:00）。官方轉播 Volleyball TV（VBTV；FIVB／バレーボールマガジン）。",
+    "playerStats": {
+      "石川真佑": {
+        "points": 2,
+        "note": "後備出發，第2、3局終盤替補上場，2分（攻擊2/2）。來源：Eczacıbaşı 球會官方場次統計／バレーボールキング 2026-12-08"
+      },
+      "廣田あい": {
+        "points": 7,
+        "note": "先發外側。WorldofVolley 2026-12-08 同韓媒마이데일리 2026-12-09 均列 7 分；未取得 FIVB 官方個人統計表原文"
+      },
+      "甲萌香": {
+        "note": "先發中間手。韓媒마이데일리 列 7 分，未有第二個可靠來源互證，故不寫 points"
+      },
+      "中川つかさ": {
+        "note": "先發二傳。未見可靠個人得分"
+      }
+    },
+    "note": "FIVB 女子俱樂部世錦賽小組A完場；NEC レッドロケッツ川崎 0-3 負 Eczacıbaşı Peron İstanbul（7-25, 17-25, 16-25；60分鐘＠Wlamir Marques，聖保羅）。NEC 先發：中川つかさ（二傳）、廣田あい、甲萌香等；山田二千華未見於 Volleyball World 先發／後備名單及 AA 出場名單。石川真佑後備出發，第2、3局終盤替補，2分。來源：Volleyball World 官方賽果／Eczacıbaşı 球會官方場次頁／バレーボールキング 2026-12-08／AA（Star）2026-12-08。",
     "leagueCountry": "巴西",
     "leagueCountryCode": "br"
   },
