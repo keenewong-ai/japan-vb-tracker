@@ -7972,20 +7972,29 @@
   {
     "id": "cev-cl-ziraat-montpellier-2026-12-09",
     "datetime": "2026-12-10T00:00:00+08:00",
-    "status": "upcoming",
+    "status": "final",
     "competition": "CEV Champions League (Men)",
     "home": "Ziraat Bankkart",
     "away": "Montpellier HSC VB",
     "venue": "TVF Ziraat Bankkart Voleybol Salonu, Ankara",
-    "score": null,
-    "setScores": null,
+    "score": "3-0",
+    "setScores": [
+      "25-20",
+      "26-24",
+      "26-24"
+    ],
     "broadcast": null,
     "japanPlayers": [
       "石川祐希"
     ],
     "gender": "men",
-    "playerStats": {},
-    "note": "CEV CL 男小組賽 CLVM 34；土耳其 12/09 19:00＝港 12/10 00:00 主場對 Montpellier HSC VB＠TVF Ziraat Bankkart Voleybol Salonu（CEV 官方 Competition View 當地時間、場地同球證名單；VolleyballTV 同列 16:00 UTC）。",
+    "playerStats": {
+      "石川祐希": {
+        "points": 8,
+        "note": "有出場；CEV 官方戰報列 Yuki Ishikawa 8 分（Nimir 24、Louati 10、Savaş 8）。來源：championsleague.cev.eu 2026-12-09"
+      }
+    },
+    "note": "CEV CL 男小組賽 Pool B 完場；Ziraat Bankkart 主場 3-0 勝 Montpellier HSC VB（25-20, 26-24, 26-24；觀眾 2,731＠TVF Ziraat Bankkart Voleybol Salonu）。石川祐希 8 分。MVP Benjamin Toniutti。來源：CEV Champions League 官方戰報 2026-12-09。",
     "leagueCountry": "土耳其",
     "leagueCountryCode": "tr"
   },
@@ -10399,13 +10408,19 @@
   {
     "id": "fivb-cwc-nec-alianza-2026-12-09",
     "datetime": "2026-12-10T00:30:00+08:00",
-    "status": "upcoming",
+    "status": "final",
     "competition": "FIVB Women's Club World Championship",
     "home": "NEC レッドロケッツ川崎",
     "away": "Club Alianza Lima",
     "venue": "Wlamir Marques Multi-Sports Gymnasium, São Paulo",
-    "score": null,
-    "setScores": null,
+    "score": "3-2",
+    "setScores": [
+      "25-22",
+      "23-25",
+      "18-25",
+      "25-13",
+      "15-9"
+    ],
     "broadcast": "VBTV（FIVB 官方）",
     "japanPlayers": [
       "中川つかさ",
@@ -10414,28 +10429,53 @@
       "甲萌香"
     ],
     "gender": "women",
-    "playerStats": {},
-    "note": "FIVB 女子俱樂部世錦賽小組A；巴西 12/9 13:30（UTC-3）＝港 12/10 00:30＠Wlamir Marques vs Alianza Lima（NEC 官方賽程稿 2026-09-08：日本時間 12/10 01:30）。官方轉播 Volleyball TV（VBTV；FIVB／バレーボールマガジン）。",
+    "playerStats": {
+      "廣田あい": {
+        "points": 15,
+        "note": "先發外側打滿5局；15分（攻擊14＋發球ace1）。來源：VBLineup box score／NEC 官方先發名單 2026-12-09"
+      },
+      "甲萌香": {
+        "points": 15,
+        "note": "先發中間手打滿5局；15分（攻擊13＋攔網2）。來源：VBLineup box score／NEC 官方先發名單 2026-12-09"
+      },
+      "中川つかさ": {
+        "points": 0,
+        "note": "先發二傳打滿5局；0分（攻擊1次無得分）。來源：VBLineup box score／NEC 官方先發名單 2026-12-09"
+      },
+      "山田二千華": {
+        "note": "未見於 NEC 官方本場先發／後備名單，亦未見於 VBLineup 出場名單"
+      }
+    },
+    "note": "FIVB 女子俱樂部世錦賽小組A完場；NEC レッドロケッツ川崎 3-2 勝 Club Alianza Lima（25-22, 23-25, 18-25, 25-13, 15-9＠Wlamir Marques）。先發含中川つかさ、廣田あい、甲萌香；山田二千華未列本場名單。廣田・甲各15分、中川0分。來源：NEC 官方試合詳細／VBLineup 2026-12-09。",
     "leagueCountry": "巴西",
     "leagueCountryCode": "br"
   },
   {
     "id": "fivb-cwc-osasco-eczacibasi-2026-12-09",
     "datetime": "2026-12-10T07:30:00+08:00",
-    "status": "upcoming",
+    "status": "final",
     "competition": "FIVB Women's Club World Championship",
     "home": "Osasco São Cristóvão Saúde",
     "away": "Eczacıbaşı Peron İstanbul",
     "venue": "Wlamir Marques Multi-Sports Gymnasium, São Paulo",
-    "score": null,
-    "setScores": null,
+    "score": "0-3",
+    "setScores": [
+      "22-25",
+      "15-25",
+      "20-25"
+    ],
     "broadcast": "VBTV（FIVB 官方）",
     "japanPlayers": [
       "石川真佑"
     ],
     "gender": "women",
-    "playerStats": {},
-    "note": "FIVB 女子俱樂部世錦賽小組A；巴西 12/9 20:30（UTC-3）＝港 12/10 07:30＠Wlamir Marques，Osasco vs Eczacıbaşı（NEC 官方賽程稿 2026-09-08／TVF 官方公告 TSİ 12/10 02:30）。官方轉播 Volleyball TV（VBTV；FIVB／バレーボールマガジン）。",
+    "playerStats": {
+      "石川真佑": {
+        "points": 0,
+        "note": "列出場（St=3）；0分、0攻擊。來源：VBLineup box score／Global Sports Archive 2026-12-09"
+      }
+    },
+    "note": "FIVB 女子俱樂部世錦賽小組A完場；Osasco São Cristóvão Saúde 主場 0-3 負 Eczacıbaşı Peron İstanbul（22-25, 15-25, 20-25＠Wlamir Marques）。石川真佑有列出場、0分。來源：VBLineup／Global Sports Archive／Volleybox 2026-12-09。",
     "leagueCountry": "巴西",
     "leagueCountryCode": "br"
   },
@@ -12081,34 +12121,53 @@
   {
     "id": "cev-cl-lublin-mladost-2026-12-09",
     "datetime": "2026-12-10T01:00:00+08:00",
-    "status": "upcoming",
+    "status": "final",
     "competition": "CEV Champions League (Men)",
     "home": "BOGDANKA LUK Lublin",
     "away": "HAOK Mladost Zagreb",
     "venue": "Hala Globus Tomasz Wójtowicz, Lublin",
-    "score": null,
-    "setScores": null,
+    "score": "3-1",
+    "setScores": [
+      "25-18",
+      "25-22",
+      "23-25",
+      "25-22"
+    ],
     "broadcast": null,
     "japanPlayers": [
       "高橋藍",
       "小川智大"
     ],
     "gender": "men",
-    "playerStats": {},
-    "note": "CEV CL 男小組賽 CLVM 69（Pool E）；波蘭 12/09 18:00 CET＝港 12/10 01:00 主場對 HAOK Mladost Zagreb＠Hala Globus Tomasz Wójtowicz（CEV 官方 Competition View 當地時間、場地同球證名單；Lublin 官網售票稿／terminarz 同列 12/9 18:00）。",
+    "playerStats": {
+      "高橋藍": {
+        "points": 17,
+        "note": "先發外側；隊內最高17分。第4局逆轉關鍵。來源：VolleyWeek 2026-12-09（引述賽後統計）／Polsat Sport 先發名單含 Ran Takahashi"
+      },
+      "小川智大": {
+        "note": "先發自由人（libero）。來源：Polsat Sport 戰報先發名單 Tomohiro Ogawa (libero) 2026-12-09；自由人無得分欄可靠數字未寫 points"
+      }
+    },
+    "note": "CEV CL 男小組賽 Pool E 完場；BOGDANKA LUK Lublin 主場 3-1 勝 HAOK Mladost Zagreb（25-18, 25-22, 23-25, 25-22＠Hala Globus）。高橋藍先發17分（隊內最高），小川智大先發自由人。MVP Aleks Grozdanov。來源：CEV 官方戰報／Polsat Sport／VolleyWeek／TVP Sport 2026-12-09。",
     "leagueCountry": "波蘭",
     "leagueCountryCode": "pl"
   },
   {
     "id": "serie-a1-busto-cuneo-2026-12-09",
     "datetime": "2026-12-10T03:30:00+08:00",
-    "status": "upcoming",
+    "status": "final",
     "competition": "Serie A1",
     "home": "UYBA Busto Arsizio",
     "away": "Granda Volley Cuneo",
     "venue": "E-Work Biella Forum, Biella",
-    "score": null,
-    "setScores": null,
+    "score": "2-3",
+    "setScores": [
+      "27-25",
+      "25-27",
+      "25-20",
+      "20-25",
+      "13-15"
+    ],
     "broadcast": null,
     "japanPlayers": [
       "關菜々巳",
@@ -12116,8 +12175,21 @@
       "秋本美空"
     ],
     "gender": "women",
-    "playerStats": {},
-    "note": "意甲第13節；義 12/09 20:30 CET＝港 12/10 03:30 主場對 Cuneo＠E-Work Biella Forum（UYBA 官網日曆）",
+    "playerStats": {
+      "和田由紀子": {
+        "points": 27,
+        "note": "先發；全場最高27分。來源：legavolleyfemminile.it UYBA 戰報／Malpensa24 tabellino Wada 27"
+      },
+      "關菜々巳": {
+        "points": 3,
+        "note": "左手小指骨折仍先發二傳；tabellino Seki 3分。來源：Malpensa24 tabellino／legavolleyfemminile.it 戰報提及 Seki"
+      },
+      "秋本美空": {
+        "points": 14,
+        "note": "出場；官方／媒體 tabellino 列 Otomo（秋本登錄名）14分。來源：Malpensa24 tabellino Otomo 14／legavolleyfemminile.it 戰報提及 Otomo"
+      }
+    },
+    "note": "意甲第13節完場；UYBA Busto Arsizio 主場 2-3 負 Granda Volley Cuneo（27-25, 25-27, 25-20, 20-25, 13-15＠E-Work Biella Forum）。和田由紀子27分、秋本美空（Otomo）14分、關菜々巳3分。來源：legavolleyfemminile.it／Malpensa24 2026-12-09。",
     "leagueCountry": "意大利",
     "leagueCountryCode": "it"
   },
@@ -12526,16 +12598,25 @@
     "leagueCountryCode": "fr"
   },
   {
-    "status": "upcoming",
+    "status": "final",
     "competition": "Serie A1 (Women)",
-    "score": null,
-    "setScores": null,
+    "score": "1-3",
+    "setScores": [
+      "17-25",
+      "20-25",
+      "25-22",
+      "23-25"
+    ],
     "broadcast": null,
     "japanPlayers": [
       "佐藤淑乃"
     ],
     "gender": "women",
-    "playerStats": {},
+    "playerStats": {
+      "佐藤淑乃": {
+        "note": "官方戰報先發為 Bosio–Egonu、Piva／Lanier、Danesi／Kurtagić、Fersino；未提及佐藤上場。未取得官方 tabellini 確認出場／得分，故不寫 points。來源：legavolleyfemminile.it Milano 戰報 2026-12-09"
+      }
+    },
     "leagueCountry": "意大利",
     "leagueCountryCode": "it",
     "id": "serie-a1-vallefoglia-milano-2026-12-09",
@@ -12543,7 +12624,7 @@
     "home": "Megabox Ond. Savio Vallefoglia",
     "away": "Numia Vero Volley Milano",
     "venue": "Pala Megabox, Pesaro",
-    "note": "意甲第13節；義 12/09 20:30 CET＝港 12/10 03:30 客場 Vallefoglia＠Pala Megabox, Pesaro（legavolleyfemminile.it 官方日曆）"
+    "note": "意甲第13節完場；Megabox Ond. Savio Vallefoglia 主場 1-3 負 Numia Vero Volley Milano（17-25, 20-25, 25-22, 23-25＠Pala Megabox）。MVP Egonu 32分。佐藤淑乃未見於戰報先發，未取得 tabellini 確認出場。來源：legavolleyfemminile.it 2026-12-09。"
   },
   {
     "status": "upcoming",
