@@ -12614,7 +12614,8 @@
     "gender": "women",
     "playerStats": {
       "佐藤淑乃": {
-        "note": "官方戰報先發為 Bosio–Egonu、Piva／Lanier、Danesi／Kurtagić、Fersino；未提及佐藤上場。未取得官方 tabellini 確認出場／得分，故不寫 points。來源：legavolleyfemminile.it Milano 戰報 2026-12-09"
+        "points": 1,
+        "note": "第1、3、4局途中出場（第1局18-10作替補發球員上場）；1分（發球ace 1）。來源：volleyball.it 第13節 tabellini（Sato 1；Top servers Sato Y. 1）／バレーボールキング 2026-12-10 18:11 JST"
       }
     },
     "leagueCountry": "意大利",
@@ -12624,7 +12625,7 @@
     "home": "Megabox Ond. Savio Vallefoglia",
     "away": "Numia Vero Volley Milano",
     "venue": "Pala Megabox, Pesaro",
-    "note": "意甲第13節完場；Megabox Ond. Savio Vallefoglia 主場 1-3 負 Numia Vero Volley Milano（17-25, 20-25, 25-22, 23-25＠Pala Megabox）。MVP Egonu 32分。佐藤淑乃未見於戰報先發，未取得 tabellini 確認出場。來源：legavolleyfemminile.it 2026-12-09。"
+    "note": "意甲第13節完場；Megabox Ond. Savio Vallefoglia 主場 1-3 負 Numia Vero Volley Milano（17-25, 20-25, 25-22, 23-25＠Pala Megabox）。MVP Egonu 32分。佐藤淑乃第1、3、4局途中出場，發球ace 1分。來源：legavolleyfemminile.it／volleyball.it tabellini／バレーボールキング 2026-12-10。"
   },
   {
     "status": "upcoming",
