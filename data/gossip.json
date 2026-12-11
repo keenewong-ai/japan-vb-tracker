@@ -875,5 +875,23 @@
     ],
     "source": "JTBスポーツ",
     "sourceUrl": "https://www.jtb.co.jp/sports/news/20261117_1/index.asp"
+  },
+  {
+    "id": "yamada-nichika-allstar-withdraw-2026-12-11",
+    "date": "2026-12-11",
+    "title": "山田二千華因狀態不佳退出 SV 全明星賽",
+    "summary": "SV.LEAGUE 12 月 11 日公布，2027 年 1 月 30 日喺エスコンフィールド HOKKAIDO 舉行嘅 SV.LEAGUE ALL STAR GAMES 2026-27，NEC レッドロケッツ川崎中間手山田二千華因狀態不佳（11 月 28 日球會已公布非隨隊）退出；SAGA 久光平山詩嫣亦因傷退出。女子由伊藤麻緒（姫路）同柳千嘉（デンソー）補上。",
+    "playerIds": [
+      "yamada-nichika"
+    ],
+    "playerNames": [
+      "山田二千華"
+    ],
+    "tags": [
+      "傷病",
+      "名單"
+    ],
+    "source": "SV.LEAGUE 公式",
+    "sourceUrl": "http://www.svleague.jp/news/detail/100948/"
   }
 ]

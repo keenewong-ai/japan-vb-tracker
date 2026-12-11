@@ -10511,13 +10511,18 @@
   {
     "id": "fivb-cwc-osasco-nec-2026-12-10",
     "datetime": "2026-12-11T07:30:00+08:00",
-    "status": "upcoming",
+    "status": "final",
     "competition": "FIVB Women's Club World Championship",
     "home": "Osasco São Cristóvão Saúde",
     "away": "NEC レッドロケッツ川崎",
     "venue": "Wlamir Marques Multi-Sports Gymnasium, São Paulo",
-    "score": null,
-    "setScores": null,
+    "score": "3-1",
+    "setScores": [
+      "19-25",
+      "25-20",
+      "25-15",
+      "25-19"
+    ],
     "broadcast": "VBTV（FIVB 官方）",
     "japanPlayers": [
       "中川つかさ",
@@ -10526,8 +10531,24 @@
       "甲萌香"
     ],
     "gender": "women",
-    "playerStats": {},
-    "note": "FIVB 女子俱樂部世錦賽小組A；巴西 12/10 20:30（UTC-3）＝港 12/11 07:30＠Wlamir Marques，Osasco vs NEC（NEC 官方賽程稿 2026-09-08：日本時間 12/11 08:30）。官方轉播 Volleyball TV（VBTV；FIVB／バレーボールマガジン）。",
+    "playerStats": {
+      "廣田あい": {
+        "points": 9,
+        "note": "先發外側打滿4局；9分（攻擊7＋攔網1＋發球ace 1）。來源：VBLineup match-by-match（Thu, Dec 10 @ Osasco，4 sets，9 pts）／스포츠조선 2026-12-11（히로타 9득점）"
+      },
+      "甲萌香": {
+        "points": 11,
+        "note": "先發中間手；11分（攻擊11）。來源：VBLineup match-by-match（Thu, Dec 10 @ Osasco，4 sets，11 pts）／스포츠조선 2026-12-11（기노에 11득점）"
+      },
+      "中川つかさ": {
+        "points": 3,
+        "note": "先發二傳打滿4局；3分。來源：VBLineup match-by-match（Thu, Dec 10 @ Osasco，4 sets，3 pts）；NEC 官方戰報提及中川第3局發球ace"
+      },
+      "山田二千華": {
+        "note": "未見於 NEC 官方本場先發／後備名單；VBLineup 列山田二千華今屆 Club Worlds 未有出場"
+      }
+    },
+    "note": "FIVB 女子俱樂部世錦賽小組A完場；Osasco São Cristóvão Saúde 主場 3-1 勝 NEC レッドロケッツ川崎（19-25, 25-20, 25-15, 25-19＠Wlamir Marques）。NEC 先發含中川つかさ、廣田あい、甲萌香；山田二千華未列本場名單。NEC 1勝2敗、A組第3位，預賽出局。來源：Volleyball World 官方賽果／SV.LEAGUE 官方 2026-12-11／NEC 官方試合詳細／バレーボールキング 2026-12-11／日經（共同）。",
     "leagueCountry": "巴西",
     "leagueCountryCode": "br"
   },
