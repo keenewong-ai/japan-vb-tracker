@@ -10482,20 +10482,29 @@
   {
     "id": "fivb-cwc-eczacibasi-alianza-2026-12-10",
     "datetime": "2026-12-11T00:30:00+08:00",
-    "status": "upcoming",
+    "status": "final",
     "competition": "FIVB Women's Club World Championship",
     "home": "Eczacıbaşı Peron İstanbul",
     "away": "Club Alianza Lima",
     "venue": "Wlamir Marques Multi-Sports Gymnasium, São Paulo",
-    "score": null,
-    "setScores": null,
+    "score": "3-0",
+    "setScores": [
+      "25-20",
+      "25-19",
+      "25-12"
+    ],
     "broadcast": "VBTV（FIVB 官方）",
     "japanPlayers": [
       "石川真佑"
     ],
     "gender": "women",
-    "playerStats": {},
-    "note": "FIVB 女子俱樂部世錦賽小組A；巴西 12/10 13:30（UTC-3）＝港 12/11 00:30＠Wlamir Marques，Eczacıbaşı vs Alianza Lima（NEC 官方賽程稿 2026-09-08／TVF 官方公告 TSİ 19:30）。官方轉播 Volleyball TV（VBTV；FIVB／バレーボールマガジン）。",
+    "playerStats": {
+      "石川真佑": {
+        "points": 6,
+        "note": "先發外側，打滿3局；6分（攻擊3＋攔網1＋發球ace 2）。來源：VBLineup match-by-match（Thu, Dec 10 vs Alianza，3 sets，6 pts）／VolleyballTV 先發名單列 4 Ishikawa"
+      }
+    },
+    "note": "FIVB 女子俱樂部世錦賽小組A完場；Eczacıbaşı Peron İstanbul 主場 3-0 勝 Club Alianza Lima（25-20, 25-19, 25-12；70分鐘＠Wlamir Marques），三戰全勝、A組第一晉級準決賽。石川真佑先發，6分（攻擊3＋攔網1＋發球ace 2）。來源：Eczacıbaşı 球會官方戰報 2026-12-10／WorldofVolley／VolleyballTV Full time／VBLineup。",
     "leagueCountry": "巴西",
     "leagueCountryCode": "br"
   },
@@ -14097,5 +14106,25 @@
     "note": "LOVB 2026-27 例行賽；當地 4/11 17:00 CT＝港 4/12 06:00 主場對 San Francisco＠Maturi Pavilion（LOVB 官方球隊賽程頁 lovb.com）",
     "leagueCountry": "美國",
     "leagueCountryCode": "us"
+  },
+  {
+    "id": "fivb-cwc-eczacibasi-bauru-2026-12-12",
+    "datetime": "2026-12-13T03:00:00+08:00",
+    "status": "upcoming",
+    "competition": "FIVB Women's Club World Championship",
+    "home": "Eczacıbaşı Peron İstanbul",
+    "away": "SESI Vôlei Bauru",
+    "venue": "Wlamir Marques Multi-Sports Gymnasium, São Paulo",
+    "score": null,
+    "setScores": null,
+    "broadcast": "VBTV（FIVB 官方）",
+    "japanPlayers": [
+      "石川真佑"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "FIVB 女子俱樂部世錦賽準決賽；A組第一 Eczacıbaşı vs B組第二 SESI Vôlei Bauru。巴西 12/12 16:00（UTC-3）＝港 12/13 03:00＠Wlamir Marques（ge 2026-12-10： sábado às 16h vs Eczacibasi；バレーボールキング 日本時間 12/13 4:00＝港 03:00；AA／t24 確認 Bauru 為 Eczacıbaşı 準決賽對手）。",
+    "leagueCountry": "巴西",
+    "leagueCountryCode": "br"
   }
 ]
