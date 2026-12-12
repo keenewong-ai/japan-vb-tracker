@@ -8232,7 +8232,7 @@
     "competition": "SuperLega",
     "score": null,
     "setScores": null,
-    "broadcast": null,
+    "broadcast": "DAZN／Rai Sport／VBTV",
     "japanPlayers": [
       "大塚達宣"
     ],
@@ -8241,18 +8241,18 @@
     "leagueCountry": "意大利",
     "leagueCountryCode": "it",
     "id": "superlega-milano-monza-2026-12-26",
-    "datetime": "2026-12-27T01:00:00+08:00",
+    "datetime": "2026-12-28T01:00:00+08:00",
     "home": "Allianz Milano",
     "away": "Vero Volley Monza",
     "venue": "Allianz Cloud, Milano",
-    "note": "SuperLega 第12節；義 12/26 18:00 CET＝港 12/27 01:00＠Allianz Cloud vs Monza（powervolleymilano.it 官方曆）"
+    "note": "SuperLega 回歸戰第1節；義 12/27（日）18:00 CET＝港 12/28 01:00＠Allianz Cloud vs Monza（powervolleymilano.it 官方曆／Lega Pallavolo 官方 schedule-tv／volleyball.it 2026-11-27：Milano–Monza 改喺 12/27 舉行；原記錄 12/26 已更正）；轉播 DAZN／Rai Sport／VBTV。"
   },
   {
     "status": "upcoming",
     "competition": "SuperLega",
     "score": null,
     "setScores": null,
-    "broadcast": null,
+    "broadcast": "DAZN／VBTV",
     "japanPlayers": [
       "大塚達宣"
     ],
@@ -8261,11 +8261,11 @@
     "leagueCountry": "意大利",
     "leagueCountryCode": "it",
     "id": "superlega-perugia-milano-2027-01-03",
-    "datetime": "2027-01-04T01:00:00+08:00",
+    "datetime": "2027-01-03T03:30:00+08:00",
     "home": "Sir Susa Scai Perugia",
     "away": "Allianz Milano",
     "venue": "Pala Barton Energy, Perugia",
-    "note": "SuperLega；義 1/3 18:00 CET＝港 1/4 01:00 客場 Perugia（powervolleymilano.it 官方曆）"
+    "note": "SuperLega 回歸戰第2節；義 1/2（六）20:30 CET＝港 1/3 03:30 客場 Perugia＠Pala Barton Energy（powervolleymilano.it 官方曆／Lega Pallavolo 官方 schedule-tv；原記錄 1/3 18:00 已更正）；轉播 DAZN／VBTV。"
   },
   {
     "id": "cev-cl-dinamo-ziraat-2027-01-05",
@@ -8312,7 +8312,7 @@
     "competition": "SuperLega",
     "score": null,
     "setScores": null,
-    "broadcast": null,
+    "broadcast": "VBTV",
     "japanPlayers": [
       "大塚達宣"
     ],
@@ -8321,11 +8321,11 @@
     "leagueCountry": "意大利",
     "leagueCountryCode": "it",
     "id": "superlega-milano-cisterna-2027-01-13",
-    "datetime": "2027-01-14T01:00:00+08:00",
+    "datetime": "2027-01-14T03:30:00+08:00",
     "home": "Allianz Milano",
     "away": "Cisterna Volley",
     "venue": "Allianz Cloud, Milano",
-    "note": "SuperLega；義 1/13 18:00 CET＝港 1/14 01:00＠Allianz Cloud vs Cisterna（powervolleymilano.it 官方曆）"
+    "note": "SuperLega 回歸戰第4節；義 1/13（三）20:30 CET＝港 1/14 03:30＠Allianz Cloud vs Cisterna（powervolleymilano.it 官方曆／Lega Pallavolo 官方 schedule-tv；原記錄 18:00 已更正）；轉播 VBTV。"
   },
   {
     "status": "upcoming",
@@ -8521,11 +8521,11 @@
     "leagueCountry": "意大利",
     "leagueCountryCode": "it",
     "id": "superlega-padova-milano-2027-02-24",
-    "datetime": "2027-02-25T01:00:00+08:00",
+    "datetime": "2027-02-25T03:30:00+08:00",
     "home": "Pallavolo Padova",
     "away": "Allianz Milano",
     "venue": null,
-    "note": "SuperLega；義 2/24 18:00 CET＝港 2/25 01:00 客場 Padova（powervolleymilano.it 官方曆）"
+    "note": "SuperLega 回歸戰第10節；義 2/24（三）20:30 CET＝港 2/25 03:30 客場 Padova（powervolleymilano.it 官方曆／Lega Pallavolo 官方 schedule-tv；原記錄 18:00 已更正）"
   },
   {
     "status": "upcoming",
@@ -9680,7 +9680,7 @@
   },
   {
     "id": "plusliga-lublin-zawiercie-2026-12-26",
-    "datetime": "2026-12-26T00:00:00+08:00",
+    "datetime": "2026-12-27T01:00:00+08:00",
     "status": "upcoming",
     "competition": "PlusLiga",
     "home": "BOGDANKA LUK Lublin",
@@ -9695,7 +9695,7 @@
     ],
     "gender": "men",
     "playerStats": {},
-    "note": "PlusLiga 第13節；波蘭 12/26＠HSW Globus（TAURON Liga 官方賽程 PDF 2026-11-13 確認日期；開波時間待官方補）",
+    "note": "PlusLiga 第13節；波蘭 12/26 18:00＝港 12/27 01:00＠HSW Globus（Kazimierza Wielkiego 8）vs Aluron CMC Warta Zawiercie（TAURON Liga 官方賽程 PDF：Warszawa, 2026-12-12 11:15 公布開波時間 18.00）",
     "leagueCountry": "波蘭",
     "leagueCountryCode": "pl"
   },

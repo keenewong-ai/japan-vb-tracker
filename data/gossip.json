@@ -893,5 +893,62 @@
     ],
     "source": "SV.LEAGUE 公式",
     "sourceUrl": "http://www.svleague.jp/news/detail/100948/"
+  },
+  {
+    "id": "yuki-31st-birthday-2026-12-11",
+    "date": "2026-12-11",
+    "title": "石川祐希迎 31 歲生日　Ziraat、FIVB、CEV 紛紛祝賀",
+    "summary": "石川祐希 12 月 11 日迎來 31 歲生日。所屬球會 Ziraat Bankkart 官方晒出佢被職員同隊友圍住、手捧生日蛋糕嘅相片；FIVB（Volleyball World）讚佢「31 年嚟一直為排球增添色彩」，並推出佢過往片段剪成嘅特別影片；CEV 亦發文祝賀，期待精彩嘅歐冠賽季。",
+    "playerIds": [
+      "ishikawa-yuki"
+    ],
+    "playerNames": [
+      "石川祐希"
+    ],
+    "tags": [
+      "生活",
+      "生日"
+    ],
+    "source": "THE DIGEST",
+    "sourceUrl": "https://thedigestweb.com/topics_detail13/id=123877"
+  },
+  {
+    "id": "sato-wada-milano-outing-2026-12-12",
+    "date": "2026-12-12",
+    "title": "佐藤淑乃公開同和田由紀子米蘭街頭放假相片",
+    "summary": "效力 Vero Volley Milano 嘅佐藤淑乃喺社交平台公開同 Busto Arsizio 嘅和田由紀子一齊喺米蘭街頭散步、去 café 休息嘅放假相片，並寫道米蘭街頭到處閃閃生輝、好似可以一直行落去。",
+    "playerIds": [
+      "sato-yoshino",
+      "wada-yukiko"
+    ],
+    "playerNames": [
+      "佐藤淑乃",
+      "和田由紀子"
+    ],
+    "tags": [
+      "生活"
+    ],
+    "source": "デイリースポーツ",
+    "sourceUrl": "https://www.daily.co.jp/general/2026/12/12/0021128815.shtml"
+  },
+  {
+    "id": "ran-cl-interview-perugia-2026-12-12",
+    "date": "2026-12-12",
+    "title": "高橋藍：目標係歐冠奪冠　想同衛冕嘅 Perugia 交手",
+    "summary": "高橋藍接受賽後訪問，回顧 Lublin 歐冠首戰 3-1 勝 Mladost Zagreb（佢先發取全隊最高 17 分），話呢場係可以成長嘅一仗；佢表示球隊目標係歐冠奪冠，最想同連續兩屆冠軍 Perugia 交手，亦提到石川祐希所屬嘅 Ziraat。",
+    "playerIds": [
+      "takahashi-ran",
+      "ogawa-tomohiro"
+    ],
+    "playerNames": [
+      "高橋藍",
+      "小川智大"
+    ],
+    "tags": [
+      "訪談",
+      "歐冠"
+    ],
+    "source": "トシキのバレログ",
+    "sourceUrl": "https://toshiki71.com/post-18729/"
   }
 ]
