@@ -12559,8 +12559,13 @@
       "宮部愛芽世"
     ],
     "gender": "women",
-    "playerStats": {},
-    "note": "法甲女第12節完場；Vandoeuvre-Nancy 主場 0-3 負 Levallois Paris Saint-Cloud（19-25, 23-25, 20-25；觀眾 1,497＠Parc des Sports des Nations），Levallois 升上榜首。宮部愛芽世本場出場情況未有可靠來源確認。來源：VolleyTracker 2026-12-12／ScoreMondo／L'Équipe（L'Avant-Garde 轉載）2026-12-12。",
+    "playerStats": {
+      "宮部愛芽世": {
+        "points": 0,
+        "note": "列名單未出場（LNV Data Project 公式記録：三局均無上場位置，各項統計為空）"
+      }
+    },
+    "note": "法甲女第12節完場；Vandoeuvre-Nancy 主場 0-3 負 Levallois Paris Saint-Cloud（19-25, 23-25, 20-25；觀眾 1,497＠Parc des Sports des Nations），Levallois 升上榜首。宮部愛芽世列名單未出場。來源：LNV Data Project 公式記録（MatchStatistics mID=9829）／VolleyTracker 2026-12-12／ScoreMondo／L'Équipe（L'Avant-Garde 轉載）2026-12-12。",
     "leagueCountry": "法國",
     "leagueCountryCode": "fr"
   },
@@ -14185,10 +14190,11 @@
     "gender": "women",
     "playerStats": {
       "石川真佑": {
-        "note": "後備席上陣名單；Terra／Jogada10 列為替補登場，未列得分數字；得分未確認（Volleyball World 先發名單／Terra 數據）"
+        "points": 0,
+        "note": "替補登場（第1、3局上場）；0分（發球4次／失誤1、接球4次、攻擊0次）。來源：VolleyStation 官方大會統計（match 2610352）／TBS NEWS DIG 2026-12-13「石川は無得点だった」"
       }
     },
-    "note": "FIVB 女子俱樂部世錦賽準決賽完場；Eczacıbaşı Peron İstanbul 先失一局，3-1 反勝 SESI Vôlei Bauru（23-25, 25-22, 25-18, 25-12＠Wlamir Marques），晉級決賽對 VakıfBank。石川真佑列後備，Terra 列為替補登場，個人得分未有可靠數字。最高分 Yaprak Erkek、Ekaterina Antropova 各 20 分。來源：Volleyball World 官方戰報 2026-12-12／Terra（Jogada10）數據。",
+    "note": "FIVB 女子俱樂部世錦賽準決賽完場；Eczacıbaşı Peron İstanbul 先失一局，3-1 反勝 SESI Vôlei Bauru（23-25, 25-22, 25-18, 25-12＠Wlamir Marques），晉級決賽對 VakıfBank。石川真佑替補登場（第1、3局上場），0分。最高分 Yaprak Erkek、Ekaterina Antropova 各 20 分。來源：Volleyball World 官方戰報 2026-12-12／Terra（Jogada10）數據／VolleyStation 官方大會統計／TBS NEWS DIG 2026-12-13。",
     "leagueCountry": "巴西",
     "leagueCountryCode": "br"
   }
