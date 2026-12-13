@@ -8028,6 +8028,26 @@
     "leagueCountryCode": "tr"
   },
   {
+    "id": "fivb-cwc-eczacibasi-vakifbank-2026-12-13",
+    "datetime": "2026-12-14T07:00:00+08:00",
+    "status": "upcoming",
+    "competition": "FIVB Women's Club World Championship",
+    "home": "Eczacıbaşı Peron İstanbul",
+    "away": "VakıfBank İstanbul",
+    "venue": "Wlamir Marques Multi-Sports Gymnasium, São Paulo",
+    "score": null,
+    "setScores": null,
+    "broadcast": "VBTV（FIVB 官方）",
+    "japanPlayers": [
+      "石川真佑"
+    ],
+    "gender": "women",
+    "playerStats": {},
+    "note": "FIVB 女子俱樂部世錦賽決賽；巴西 12/13（日）20:00（UTC-3）＝港 12/14 07:00＠Wlamir Marques（Web Vôlei 引 FIVB 決賽階段賽程：決賽 20h；365Scores 2026-12-12 確認 VakıfBank 3-0 勝 Osasco 晉級決賽，決賽 13/12 20h）。",
+    "leagueCountry": "巴西",
+    "leagueCountryCode": "br"
+  },
+  {
     "id": "fivb-cwc-renata-ziraat-2026-12-15",
     "datetime": "2026-12-15T23:00:00+08:00",
     "status": "upcoming",
@@ -9579,20 +9599,31 @@
   {
     "id": "plusliga-chelm-skra-2026-12-12",
     "datetime": "2026-12-13T01:00:00+08:00",
-    "status": "upcoming",
+    "status": "final",
     "competition": "PlusLiga",
     "home": "Podziemia Kredowe ChKS Chełm",
     "away": "PGE GiEK SKRA Bełchatów",
     "venue": "HS MOSiR Chełm",
-    "score": null,
-    "setScores": null,
+    "score": "3-2",
+    "setScores": [
+      "25-19",
+      "25-22",
+      "22-25",
+      "23-25",
+      "16-14"
+    ],
     "broadcast": null,
     "japanPlayers": [
       "今橋祐希"
     ],
     "gender": "men",
-    "playerStats": {},
-    "note": "PlusLiga 第11節；波蘭 12/12 18:00＝港 12/13 01:00＠HS MOSiR Chełm（Graniczna 2A）vs SKRA（官方賽程 PDF：Warszawa, 2026-11-26 21:22；skra.pl 官方賽程同列 18:00）。今橋祐希列 Chełm 報名名單（二傳）。",
+    "playerStats": {
+      "今橋祐希": {
+        "points": 2,
+        "note": "先發二傳；2分；第1局最後一球以攻擊得分（Polsat Sport 戰報先發名單／taksiegra 球員得分表）"
+      }
+    },
+    "note": "PlusLiga 第11節完場；Podziemia Kredowe ChKS Chełm 主場 3-2 勝 PGE GiEK SKRA Bełchatów（25-19, 25-22, 22-25, 23-25, 16-14；131分鐘＠HS MOSiR Chełm），Chełm 本季第4勝。今橋祐希先發二傳，2分。Chełm 最高分 Amirhossein Esfandiar 24分。來源：Polsat Sport 戰報 2026-12-12／taksiegra 統計 2026-12-12。",
     "leagueCountry": "波蘭",
     "leagueCountryCode": "pl"
   },
@@ -12513,19 +12544,23 @@
   {
     "id": "ligue-a-vandoeuvre-levallois-2026-12-12",
     "datetime": "2026-12-13T02:30:00+08:00",
-    "status": "upcoming",
+    "status": "final",
     "competition": "Ligue A (Women)",
     "home": "Vandoeuvre-Nancy",
     "away": "Levallois Paris Saint-Cloud",
-    "score": null,
-    "setScores": null,
+    "score": "0-3",
+    "setScores": [
+      "19-25",
+      "23-25",
+      "20-25"
+    ],
     "broadcast": null,
     "japanPlayers": [
       "宮部愛芽世"
     ],
     "gender": "women",
     "playerStats": {},
-    "note": "法甲女第12節；法 12/12 19:30 CET＝港 12/13 02:30 客場 vs Vandoeuvre-Nancy（Sport365 賽程表／JDS 活動頁 2026-11-27 更新）。",
+    "note": "法甲女第12節完場；Vandoeuvre-Nancy 主場 0-3 負 Levallois Paris Saint-Cloud（19-25, 23-25, 20-25；觀眾 1,497＠Parc des Sports des Nations），Levallois 升上榜首。宮部愛芽世本場出場情況未有可靠來源確認。來源：VolleyTracker 2026-12-12／ScoreMondo／L'Équipe（L'Avant-Garde 轉載）2026-12-12。",
     "leagueCountry": "法國",
     "leagueCountryCode": "fr"
   },
@@ -14131,20 +14166,29 @@
   {
     "id": "fivb-cwc-eczacibasi-bauru-2026-12-12",
     "datetime": "2026-12-13T03:00:00+08:00",
-    "status": "upcoming",
+    "status": "final",
     "competition": "FIVB Women's Club World Championship",
     "home": "Eczacıbaşı Peron İstanbul",
     "away": "SESI Vôlei Bauru",
     "venue": "Wlamir Marques Multi-Sports Gymnasium, São Paulo",
-    "score": null,
-    "setScores": null,
+    "score": "3-1",
+    "setScores": [
+      "23-25",
+      "25-22",
+      "25-18",
+      "25-12"
+    ],
     "broadcast": "VBTV（FIVB 官方）",
     "japanPlayers": [
       "石川真佑"
     ],
     "gender": "women",
-    "playerStats": {},
-    "note": "FIVB 女子俱樂部世錦賽準決賽；A組第一 Eczacıbaşı vs B組第二 SESI Vôlei Bauru。巴西 12/12 16:00（UTC-3）＝港 12/13 03:00＠Wlamir Marques（ge 2026-12-10： sábado às 16h vs Eczacibasi；バレーボールキング 日本時間 12/13 4:00＝港 03:00；AA／t24 確認 Bauru 為 Eczacıbaşı 準決賽對手）。",
+    "playerStats": {
+      "石川真佑": {
+        "note": "後備席上陣名單；Terra／Jogada10 列為替補登場，未列得分數字；得分未確認（Volleyball World 先發名單／Terra 數據）"
+      }
+    },
+    "note": "FIVB 女子俱樂部世錦賽準決賽完場；Eczacıbaşı Peron İstanbul 先失一局，3-1 反勝 SESI Vôlei Bauru（23-25, 25-22, 25-18, 25-12＠Wlamir Marques），晉級決賽對 VakıfBank。石川真佑列後備，Terra 列為替補登場，個人得分未有可靠數字。最高分 Yaprak Erkek、Ekaterina Antropova 各 20 分。來源：Volleyball World 官方戰報 2026-12-12／Terra（Jogada10）數據。",
     "leagueCountry": "巴西",
     "leagueCountryCode": "br"
   }
