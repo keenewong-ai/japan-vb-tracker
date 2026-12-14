@@ -8066,13 +8066,13 @@
     "venue": "Arena Sosnowiec, Sosnowiec",
     "score": null,
     "setScores": null,
-    "broadcast": null,
+    "broadcast": "VBTV（FIVB 官方）／HT SPOR（土耳其）",
     "japanPlayers": [
       "石川祐希"
     ],
     "gender": "men",
     "playerStats": {},
-    "note": "FIVB 男子俱樂部世錦賽小組A；波蘭 12/15 16:00 CET＝港 23:00＠Arena Sosnowiec（TVF 官方公告 10/30／WorldofVolley CET 賽程）",
+    "note": "FIVB 男子俱樂部世錦賽小組A；波蘭 12/15 16:00 CET＝港 23:00＠Arena Sosnowiec（TVF 官方公告 10/30／WorldofVolley CET 賽程）；轉播 VBTV（バレー図鑑 2026-12-13：日本電視／FOD 未有轉播公布）／HT SPOR（TVF 官方公告 2026-12-13）",
     "leagueCountry": "波蘭",
     "leagueCountryCode": "pl"
   },
@@ -8086,13 +8086,13 @@
     "venue": "Arena Sosnowiec, Sosnowiec",
     "score": null,
     "setScores": null,
-    "broadcast": null,
+    "broadcast": "VBTV（FIVB 官方）／HT SPOR（土耳其）",
     "japanPlayers": [
       "石川祐希"
     ],
     "gender": "men",
     "playerStats": {},
-    "note": "FIVB 男子俱樂部世錦賽小組A；波蘭 12/16 19:30 CET＝港 12/17 02:30＠Arena Sosnowiec（TVF 官方公告 10/30／WorldofVolley CET 賽程）",
+    "note": "FIVB 男子俱樂部世錦賽小組A；波蘭 12/16 19:30 CET＝港 12/17 02:30＠Arena Sosnowiec（TVF 官方公告 10/30／WorldofVolley CET 賽程）；轉播 VBTV（バレー図鑑 2026-12-13：日本電視／FOD 未有轉播公布）／HT SPOR（TVF 官方公告 2026-12-13）",
     "leagueCountry": "波蘭",
     "leagueCountryCode": "pl"
   },
@@ -8106,13 +8106,13 @@
     "venue": "Arena Sosnowiec, Sosnowiec",
     "score": null,
     "setScores": null,
-    "broadcast": null,
+    "broadcast": "VBTV（FIVB 官方）／HT SPOR（土耳其）",
     "japanPlayers": [
       "石川祐希"
     ],
     "gender": "men",
     "playerStats": {},
-    "note": "FIVB 男子俱樂部世錦賽小組A；波蘭 12/17 16:00 CET＝港 23:00＠Arena Sosnowiec（TVF 官方公告 10/30／WorldofVolley CET 賽程）",
+    "note": "FIVB 男子俱樂部世錦賽小組A；波蘭 12/17 16:00 CET＝港 23:00＠Arena Sosnowiec（TVF 官方公告 10/30／WorldofVolley CET 賽程）；轉播 VBTV（バレー図鑑 2026-12-13：日本電視／FOD 未有轉播公布）／HT SPOR（TVF 官方公告 2026-12-13）",
     "leagueCountry": "波蘭",
     "leagueCountryCode": "pl"
   },
@@ -9709,14 +9709,14 @@
     "venue": "HSW Globus, Lublin",
     "score": null,
     "setScores": null,
-    "broadcast": null,
+    "broadcast": "フジテレビNEXT（日本 12/19 22:55–翌02:25 生中継／12/20 13:35 再放送）",
     "japanPlayers": [
       "高橋藍",
       "小川智大"
     ],
     "gender": "men",
     "playerStats": {},
-    "note": "PlusLiga 第12節；波蘭 12/19 15:00＝港 22:00＠HSW Globus（Kazimierza Wielkiego 8）vs PGE Projekt Warszawa（TAURON Liga 官方賽程 PDF Warszawa, 2026-12-06 確認開波時間 15.00）。",
+    "note": "PlusLiga 第12節；波蘭 12/19 15:00＝港 22:00＠HSW Globus（Kazimierza Wielkiego 8）vs PGE Projekt Warszawa（TAURON Liga 官方賽程 PDF Warszawa, 2026-12-06 確認開波時間 15.00）。轉播 フジテレビNEXT ライブ・プレミアム：日本 12/19（土）22:55–翌02:25 生中継（港 21:55 起；スカパー！番組頁／フジテレビNEXT 週間番組表），12/20（日）13:35 再放送（フジテレビNEXT 週間番組表）。",
     "leagueCountry": "波蘭",
     "leagueCountryCode": "pl"
   },
@@ -10994,7 +10994,7 @@
     "competition": "CEV Champions League (Women)",
     "home": "Vasas Óbuda Budapest",
     "away": "Levallois Paris Saint-Cloud",
-    "venue": null,
+    "venue": "Érd Aréna, Érd",
     "score": null,
     "setScores": null,
     "broadcast": null,
@@ -11003,7 +11003,7 @@
     ],
     "gender": "women",
     "playerStats": {},
-    "note": "CEV CL Pool C 客場；匈 12/15 18:30 CET＝港 12/16 01:30 vs Vasas Óbuda Budapest（volleyball.it 引 CEV 裁判任命／Wikipedia 賽程）。",
+    "note": "CEV CL Pool C 客場；匈 12/15 18:30 CET＝港 12/16 01:30 vs Vasas Óbuda Budapest（volleyball.it 引 CEV 裁判任命／Wikipedia 賽程）。場地 Érd Aréna（Vasas SC 官網賽事頁列 Női Bajnokok Ligája 3. forduló 2026/12/15 18:30＠Érd Aréna）。",
     "leagueCountry": "歐洲",
     "leagueCountryCode": "eu"
   },
