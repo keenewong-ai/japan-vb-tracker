@@ -986,5 +986,39 @@
     ],
     "source": "デイリースポーツ",
     "sourceUrl": "https://www.daily.co.jp/general/2026/12/14/0021134662.shtml"
+  },
+  {
+    "id": "ran-polsat-interview-growth-2026-12-15",
+    "date": "2026-12-15",
+    "title": "高橋藍接受 Polsat Sport 訪問：波蘭聯賽「ここではさらに成長できる」",
+    "summary": "Lublin 第 11 節 3-0 勝 Norwid、開幕 11 連勝之後，高橋藍接受波蘭 Polsat Sport 訪問。佢形容波蘭聯賽係「世界でもトップクラスのリーグの一つ」，同身體能力同力量出色嘅波蘭球員一齊比賽係好寶貴嘅經驗，並話「ここではさらに成長できる」。佢特別提到對角 Sawicki 嘅發球令佢印象深刻，亦多謝 Lublin 球迷主場同作客都到場支持。",
+    "playerIds": [
+      "takahashi-ran"
+    ],
+    "playerNames": [
+      "高橋藍"
+    ],
+    "tags": [
+      "訪談"
+    ],
+    "source": "バレーボールキング",
+    "sourceUrl": "https://volleyballking.jp/article/100139/"
+  },
+  {
+    "id": "yuki-vw-cwc-interview-2026-12-15",
+    "date": "2026-12-15",
+    "title": "石川祐希接受 Volleyball World 訪問：男子世俱盃目標奪冠　先求小組出線",
+    "summary": "男子俱樂部世錦賽開賽前，石川祐希接受 Volleyball World 訪問。佢話奪得世俱盃冠軍係 Ziraat 今季目標之一，但首要係小組出線，之後一場一場咁打；去年隨 Perugia 奪冠但出場機會唔多，所以今年更期待可以為 Ziraat 上場出力。如果之後遇上舊球會 Perugia，佢話會係特別嘅體驗。佢亦表示喺土耳其生活同打球感覺好好，並談及明年世界盃抽籤。",
+    "playerIds": [
+      "ishikawa-yuki"
+    ],
+    "playerNames": [
+      "石川祐希"
+    ],
+    "tags": [
+      "訪談"
+    ],
+    "source": "Volleyball World",
+    "sourceUrl": "https://www.volleyballworld.com/news/yuki-ishikawa-comfortable-where-he-is-excited-about-new-season-s-challenges"
   }
 ]
