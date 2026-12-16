@@ -8059,20 +8059,32 @@
   {
     "id": "fivb-cwc-renata-ziraat-2026-12-15",
     "datetime": "2026-12-15T23:00:00+08:00",
-    "status": "upcoming",
+    "status": "final",
     "competition": "FIVB Men's Club World Championship",
     "home": "Vôlei Renata",
     "away": "Ziraat Bankkart",
     "venue": "Arena Sosnowiec, Sosnowiec",
-    "score": null,
-    "setScores": null,
+    "score": "1-3",
+    "setScores": [
+      "24-26",
+      "27-25",
+      "25-27",
+      "21-25"
+    ],
     "broadcast": "VBTV（FIVB 官方）／HT SPOR（土耳其）",
     "japanPlayers": [
       "石川祐希"
     ],
     "gender": "men",
-    "playerStats": {},
-    "note": "FIVB 男子俱樂部世錦賽小組A；波蘭 12/15 16:00 CET＝港 23:00＠Arena Sosnowiec（TVF 官方公告 10/30／WorldofVolley CET 賽程）；轉播 VBTV（バレー図鑑 2026-12-13：日本電視／FOD 未有轉播公布）／HT SPOR（TVF 官方公告 2026-12-13）",
+    "playerStats": {
+      "石川祐希": {
+        "points": 12,
+        "attacks": 10,
+        "blocks": 2,
+        "note": "先發；12分（攻擊10、攔網2）。第2局一度被換落場，第3局重返。來源：voleybolaktuel 球員數據表 2026-12-15／TBS NEWS DIG 2026-12-16 02:28 JST／volleyball.it tabellino"
+      }
+    },
+    "note": "FIVB 男子俱樂部世錦賽小組A完場；Vôlei Renata 主場 1-3 負 Ziraat Bankkart（24-26, 27-25, 25-27, 21-25＠Arena Sosnowiec）。石川祐希先發12分（攻擊10、攔網2），隊內第3高。Nimir 34分為全場最高。Ziraat 小組首戰取勝。來源：FIVB VIS 官方結果／Volleyball World 賽程頁／TBS NEWS DIG／volleyball.it／voleybolaktuel／Akşam 2026-12-15。",
     "leagueCountry": "波蘭",
     "leagueCountryCode": "pl"
   },
@@ -10990,20 +11002,28 @@
   {
     "id": "cev-cl-vasas-levallois-2026-12-15",
     "datetime": "2026-12-16T01:30:00+08:00",
-    "status": "upcoming",
+    "status": "final",
     "competition": "CEV Champions League (Women)",
     "home": "Vasas Óbuda Budapest",
     "away": "Levallois Paris Saint-Cloud",
     "venue": "Érd Aréna, Érd",
-    "score": null,
-    "setScores": null,
+    "score": "3-0",
+    "setScores": [
+      "25-23",
+      "28-26",
+      "25-15"
+    ],
     "broadcast": null,
     "japanPlayers": [
       "宮部愛芽世"
     ],
     "gender": "women",
-    "playerStats": {},
-    "note": "CEV CL Pool C 客場；匈 12/15 18:30 CET＝港 12/16 01:30 vs Vasas Óbuda Budapest（volleyball.it 引 CEV 裁判任命／Wikipedia 賽程）。場地 Érd Aréna（Vasas SC 官網賽事頁列 Női Bajnokok Ligája 3. forduló 2026/12/15 18:30＠Érd Aréna）。",
+    "playerStats": {
+      "宮部愛芽世": {
+        "note": "列名單未出場（CEV 官方 MatchStatistics ID=87398：三局均無上場位置，各項統計為空；Nemzeti Sport 賽後出場名單亦無其名）"
+      }
+    },
+    "note": "CEV CL 女小組賽 Pool C 第3輪完場；Vasas Óbuda Budapest 主場 3-0 勝 Levallois Paris Saint-Cloud（25-23, 28-26, 25-15；84分鐘＠Érd Aréna；觀眾 924）。Levallois 小組3戰全敗、仍未贏一局。宮部愛芽世列名單未出場。MVP Naiane De Almeida Rios；最高分 Šunderlíková 22分。來源：CEV 官方戰報 2026-12-15／CEV MatchStatistics／Nemzeti Sport／dicodusport 2026-12-15。",
     "leagueCountry": "歐洲",
     "leagueCountryCode": "eu"
   },
